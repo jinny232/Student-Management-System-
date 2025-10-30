@@ -1,0 +1,2339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Scholarship</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="scholarship.css" rel="stylesheet">
+    <style>
+        .footer i{
+            font-size:25px;
+            margin-left:20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+      <!-- Sidebar Start -->
+    <div class="sidebar pe-6 pb-3">
+      <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+    
+        <nav class="navbar navbar">
+            <div class="d-flex align-items-center ms-4 mb-4">
+              <div class="position-relative">
+                 <a href="profile.html"> <img class="rounded-circle" src="assets/images/gallery/shen.jpg" alt="" style="width: 40px; height: 40px;"></a>
+                  <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+              </div>
+              <div class="ms-3">
+                  <h4 class="text-secondary fw-normal mb-0">April Moe</h4>
+              </div>
+          </div>
+            <div class="navbar-nav w-100">
+              <a href="info.html" class="nav-item nav-link"><i class="fa fa-user me-2"></i>Profile</a>
+                <a href="announcement_user.html" class="nav-item nav-link"><i class="fas fa-bullhorn fa-lg me-2"></i>Announcement</a>
+                <a href="newsfeed.html" class="nav-item nav-link"><i class="fas fa-newspaper me-2"></i>NewsFeed</a>
+                <a href="Scholarship.html" class="nav-item nav-link active"style=" box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"><i class="fas fa-graduation-cap me-2"></i>Scholarship</a>
+                <a href="library-html.html" class="nav-item nav-link"><i class="fas fa-file-alt me-2"></i>Library</a>
+                <a href="template.html" class="nav-item nav-link"><i class="fas fa-book me-2"></i>Template</a>
+                <div class="nav-item dropdown">
+                  <a href="#" class="nav-item nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fas fa-users me-2"></i>Club</a>
+                  <div class="dropdown-menu bg-transparent border-0">
+                      <a href="club.html" class="dropdown-item"><i class="fas fa-user-friends me-2"></i>Club</a>
+                      <a href="club-posts.html" class="dropdown-item"><i class="fas fa-user-check me-2"></i>Joined Club</a>
+                      <a href="club-create.html" class="dropdown-item"><i class="fas fa-user-edit me-2"></i>Create Club</a>
+                  </div>
+              </div>   
+                <a href="user_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>Logout</a>
+            </div>
+        </nav>
+    </div>
+    <!-- Sidebar End -->
+        <!-- Content Start -->
+        <div class="content">
+            <!-- Navbar Start -->
+            <nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-2 py-0">
+              
+              <a href="#" class="sidebar-toggler text-light flex-shrink-0">
+                  <i class="fa fa-bars"></i>
+              </a>
+              <form class="d-none d-md-flex ms-4">
+                  <input class="form-control bg-white btn-outline-info border-0" type="search" placeholder="Search">
+              </form>
+              <div class="navbar-nav align-items-center ms-auto">
+                <div class="nav-item">
+                  <a href="post_form.html" class="nav-link">
+                      <i class="fa fa-upload me-lg-2"></i>
+                      <span class="d-none d-lg-inline-flex text-white">Post</span>
+                  </a>
+              </div>
+                <div class="nav-item">
+                  <a href="chatpage.html" class="nav-link">
+                      <i class="fa fa-envelope me-lg-2"></i>
+                      <span class="d-none d-lg-inline-flex text-white">Message</span>
+                  </a>
+              </div>
+                  <div class="nav-item dropdown">
+                      <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+                          <i class=" nav-link fa fa-bell me-lg-2"></i>
+                          <span class="d-none d-lg-inline-flex text-white">Notification</span>
+                      </a>
+                      <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                              <small>1 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                              <small>10 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                              <small>15 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item text-center">See all notifications</a>
+                      </div>
+                  </div>
+              </div>
+          </nav>
+            <!-- Navbar End -->
+
+
+            <!-- Button Start -->
+            <div class="container-fluid pt-4 px-4 " style="background-color: #e8f2f7">
+                <div class="row g-4 " style="height:100vh">
+                    <div class="col-12 col-lg-8 col-md-8 col-sm-12"  >
+                        <div class="row position-relative overflow-auto" style="height:90vh;">
+
+                       
+
+                            <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                                <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.623)">
+                                    <div class="row header" style="height:7vh;">
+                                        <div class="col-12 d-flex justify-content-between">
+                                                <div class="me-2 d-flex m-2">
+                                                 <img src="img/t2.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                                
+                                                    <div>
+                                                      <span class="text-info">Thu Htoo San </span><br>
+                                                      <span class="text-secondary" style="font-size:14px">4hr</span>
+                                                    </div>
+                                                    </div>
+                                                    
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i>
+                                          </div>
+                                        </div>
+                                    </div>
+                                    <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/a.jpg" alt="" style="width:100px;height:100px">
+                                                  </div>
+                                                <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: larger;font-style: italic;
+                                                    color:rgb(132, 46, 218)">Cyber-Security</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters</li>
+                                                        <li class="list-item">Computer Science & IT</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Queensland</li>
+                                                        <li class="list-item">Expires in 40days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/queensland-government-cyber-security-undergraduate-scholarship-at-university-of-queensland" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                    </div>
+
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>24 likes</p>
+                                    </div></i>
+                                  
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>11 comments</p>
+
+
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                    <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                           
+                                            <div class="col-12 d-flex ">
+                                                <div class="me-2">
+                                                     <img src="img/t2.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                                
+                                                <div>
+                                                          <span class="text-info">San San </span><br>  
+                                                          <span class="text-secondary" style="font-size:14px">4hr</span>
+                                                        </div>     
+                                                </div>
+                                                <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                                
+                                        </div>
+                                                 <div class="row body px-3 mt-4">
+                                                <div class="col-12 d-flex">
+                                                        <div class="me-3" >
+                                                          <img src="img/a.jpg" alt="" style="width:100px;height:100px">
+                                                        </div>
+                                                        <div class="">
+                                                          <div><span style="margin-left: 20px;justify-content: center;font-size: larger;
+                                                          color:rgb(163, 27, 221)">Cyber-Security</span></div><br>
+                                                          <ul  class="group-list">
+                                                              <li class="list-item">Masters</li>
+                                                              <li class="list-item">Computer Science & IT</li>
+                                                              <li class="list-item">Open to all nationals</li>
+                                                              <li class="list-item">University of Queensland</li>
+                                                              <li class="list-item">Expires in 40days</li>
+                                                              <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/queensland-government-cyber-security-undergraduate-scholarship-at-university-of-queensland" >www.scholarship.com</a></li>
+      
+                                                          </ul>
+                                                        </div>
+                                            </div>
+                                     </div>
+                                   
+                                        <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like">
+                                                <i  class="fa fa-thumbs-up btn"></i></i></a>
+                                                 <p>25 likes</p>
+                                        </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>11 comments</p>
+
+                                        
+
+                                     <div class="com-person">
+                                        <img src="img/nyan.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Nyan Lin</span><br> 
+                                              
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Thank you so much bro;</span><br>
+                                        
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      
+                                      
+                                      
+                                      </div>
+                                      </div><br><br>
+                                      
+                                      <div class="com-person">
+                                        <img src="img/lisa.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">May Bo</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">I hope to get this scholarship.</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                           
+                                      <div class="com-person">
+                                        <img src="img/chi.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Moe Satt </span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Thanks for posting!</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                     </div>
+                                      </div><br><br>
+                                           
+                                      <div class="com-person">
+                                        <img src="img/13.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Jinn Jinn</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">How can I find the details?</span> <br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                           
+                                      <div class="com-person">
+                                        <img src="img/11.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Khin Myo</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Please post more about the scholarship</span><br> 
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+
+                                      <div class="com-person">
+                                        <img src="img/2.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Smith</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Is there any scholarship related to computer science</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                      
+                                      <div class="com-person">
+                                        <img src="img/jennie.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Jennie</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">This scholarship is really beneficial,so I would like to apply!</span> <br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      
+                                      </div>
+                                      </div><br><br>
+
+                                      <div class="com-person">
+                                        <img src="img/jiso.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Jiso</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Is there any scholarship related to computer science</span> <br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                      
+                                      <div class="com-person">
+                                        <img src="img/10.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Yoon Yoon</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">I will also apply for the scholarship</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                      
+                                      <div class="com-person">
+                                        <img src="img/3.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Chiquata</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Please send me a scholarship for business!</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+
+                                      <div class="com-person">
+                                        <img src="img/jiso.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+
+                                              <span class="text-info">Jiso</span><br> 
+                                        <div class="com-name">
+                                        <span style="font-size: large;">Is there any scholarship related to computer science</span><br>
+                                        <div class="com-actions btn">
+                                          <span class="action">Reply</span>
+                                          <span class="action">Edit</span>
+                                          <span class="action">Delete</span>
+                                      </div> 
+                                      </div>
+                                      </div><br><br>
+                                    </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none " id="chatbox" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3 btn" style="font-size:17px"></i>
+                                           </div>
+
+
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                     </div>
+                       
+                       
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-4" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.675)"v>
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/admin.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info">May Yadanar Bo</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1hr</span>
+                                                      
+                                                    </div>          
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                            <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/b.png" alt="" style="width:100px;height:100px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: larger;
+                                                    color:rgb(108, 32, 240)">Ramsay MSc Bursary</span></div><br>
+                                                   
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters</li>
+                                                        <li class="list-item">Computer Science & IT</li>
+                                                        <li class="list-item">Open EU nationals</li>
+                                                        <li class="list-item">University of Birmingham</li>
+                                                        <li class="list-item">Expires in 20 days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/ramsay-msc-bursary-at-university-of-birmingham" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                            </div>
+
+                            <div class="footer px-2 mt-2">
+                                <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                    <p>35 likes</p>
+                                </div></i>
+                                <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post2"></i>
+                                    <p>12 comments</p>
+
+                                    <div class="modal fade" id="post2" aria-hidden="true">
+                                        <div class="modal-dialog modal-lg">
+                                          <div class="modal-content">
+                                            <div class="modal-header border-0">
+                                                                                       
+                                            </div>
+                                      <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                             
+                                              <div class="col-12 d-flex justify-content-between ">
+                                                  <div class="me-2 d-flex m-2">
+                                                       <img src="img/b.png" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                               
+                                                  <div>
+                                                            <span class="text-info">Bo Bo</span><br>  
+                                                            <span class="text-secondary" style="font-size:14px">4hr</span>
+                                                          </div>      
+                                                  </div>
+                                                  <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                                  
+                                          </div>
+                                                   <div class="row body px-3 mt-4">
+                                                  <div class="col-12 d-flex">
+                                                          <div class="me-3 d-flex" >
+                                                            <img src="img/a.jpg" alt="" style="width:100px;height:100px">
+                                                          </div>
+                                                          <div class="">
+                                                            <div><span style="margin-left: 20px;justify-content: center;font-size: larger;
+                                                            color:rgb(146, 28, 230)">Ramsay MSc Bursary</span></div><br>
+                                                            <ul  class="group-list">
+                                                                <li class="list-item">Masters</li>
+                                                                <li class="list-item">Computer Science & IT</li>
+                                                                <li class="list-item">Open EU nationals</li>
+                                                                <li class="list-item">University of Birmingham</li>
+                                                                <li class="list-item">Expires in 20 days</li>
+                                                                <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/ramsay-msc-bursary-at-university-of-birmingham" >www.scholarship.com</a></li>
+        
+                                                            </ul>
+                                                          </div>
+                                              </div>
+                                       </div>
+                                     
+                                          <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like">
+                                                  <i  class="fa fa-thumbs-up btn"></i></i></a>
+                                                   <p>36 likes</p>
+                                          </div></i>
+                                      <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post2"></i>
+                                          <p>12 comments</p>
+                                       <div class="com-person">
+                                          <img src="img/nyan.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Nyan Lin</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Thank you so much bro;</span> </div>
+                                        </div><br><br>
+                                        
+                                        <div class="com-person">
+                                          <img src="img/lisa.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">May Bo</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">I hope to get this scholarship.</span> </div>
+                                        </div><br><br>
+                                             
+                                        <div class="com-person">
+                                          <img src="img/chi.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Moe Satt </span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Thanks for posting!</span> </div>
+                                        </div><br><br>
+                                             
+                                        <div class="com-person">
+                                          <img src="img/13.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Jinn Jinn</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">How can I find the details?</span> </div>
+                                        </div><br><br>
+                                             
+                                        <div class="com-person">
+                                          <img src="img/11.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Khin Myo</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Please post more about the scholarship</span> </div>
+                                        </div><br><br>
+  
+                                        <div class="com-person">
+                                          <img src="img/2.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Smith</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Is there any scholarship related to computer science</span> </div>
+                                        </div><br><br>
+                                        
+                                        <div class="com-person">
+                                          <img src="img/jennie.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Jennie</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">This scholarship is really beneficial,so I would like to apply!</span> </div>
+                                        </div><br><br>
+  
+                                        <div class="com-person">
+                                          <img src="img/jiso.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Jiso</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Is there any scholarship related to computer science</span> </div>
+                                        </div><br><br>
+                                        
+                                        <div class="com-person">
+                                          <img src="img/10.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Yoon Yoon</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">I will also apply for the scholarship</span> </div>
+                                        </div><br><br>
+                                        
+                                        <div class="com-person">
+                                          <img src="img/3.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Chiquata</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Please send me a scholarship for business!</span> </div>
+                                        </div><br><br>
+  
+                                        <div class="com-person">
+                                          <img src="img/jiso.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+  
+                                                <span class="text-info">Jiso</span><br> 
+                                          <div class="com-name">
+                                          <span style="font-size: large;">Is there any scholarship related to computer science</span> </div>
+                                        </div><br><br>
+                                      </div>
+                                             <div class="float-start ms-3 border-0 p-3 input-group ">
+                                              <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                               <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                             </div>
+                                          </div>
+                                        </div>
+  
+                                      </div>
+                                  </div>
+                                </div>
+                        </div>
+                        
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between ">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/bo.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info">Thet Paing Phyo</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">20min</span>
+                                                     
+                                                    </div>       
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-4" >
+                                                    <img src="img/c.png" alt="" style="width:100px;height:100px">
+                                                  </div>
+                                                  <div class="">
+                                                     <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(168, 33, 236)">Computer Science</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors</li>
+                                                        <li class="list-item">Computer Science</li>
+                                                        <li class="list-item">Open to Australia & New Zealand nationals</li>
+                                                        <li class="list-item">University of Melbourne</li>
+                                                        <li class="list-item">Expires in 26days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/boeing-awards-for-excellence-in-computer-science-at-university-of-melbourne">www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+                                
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p> 123likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>15 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                        
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between ">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/nyan.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                           
+                                            <div>
+                                                      <span class="text-info">Khin Myo Thiri</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1hr</span>
+                                                     
+                                                    </div>     
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-4" >
+                                                    <img src="img/j.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(139, 36, 243)">Engineering Scholarships</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters</li>
+                                                        <li class="list-item">Civil Engineering </li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Manchester</li>
+                                                        <li class="list-item">Deadline varies</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/engineering-the-future-scholarships-at-university-of-manchester" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>45 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>23 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between ">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/chi.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                          
+                                            <div>
+                                                      <span class="text-info">Moe Satt Pwint</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1hr</span>
+                                                    </div>         
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/e.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(120, 33, 241)">Computer Science</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters></li>
+                                                        <li class="list-item">Applied Computer Science and Artificial Intelligence</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Bradford</li>
+                                                        <li class="list-item">Deadline varies</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/scholarship-for-applied-computer-science-and-artificial-intelligence-at-university-of-bradford" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>23 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>59 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between ">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/13.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                        
+                                            <div>
+                                                      <span class="text-info">Thandar</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">7min</span>
+                                                      
+
+                                                    </div>        
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/f.jpg" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                   <div> <span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(170, 34, 237)">Undergraduate Scholarships</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors</li>
+                                                        <li class="list-item">Computer & Information sciences</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Strathclyde</li>
+                                                        <li class="list-item">Expires in 17days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/faculty-of-science-undergraduate-scholarships-for-international-students-at-university-of-strathclyde" >www.shcolarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>50 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>24 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/11.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info">Sue</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">10min</span>
+                                                      
+                                                    </div>          
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3 " >
+                                                    <img src="img/f.jpg" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(110, 44, 243)">Engineering Scholarships</span></div><br>
+                                                    <ul class="group-list">
+                                                        <li class="list-item">Bachelors</li>
+                                                        <li class="list-item">Science or computer technology</li>
+                                                        <li class="list-item">Open to Residents</li>
+                                                        <li class="list-item"> University in USA</li>
+                                                        <li class="list-item">Expired!Try next time</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/clevelands-future-engineers-scholarship">www.scholarship.com</a>
+                                                        </li>
+
+                                                   
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-2">
+                                     <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>34 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>20 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/9.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info"> Nandar </span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">3days</span>
+                                                      
+                                                    </div>          
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/g.jpg" alt="" style="width:100px;height:100px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(137, 44, 235)">Engineering And Computing</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors</li>
+                                                        <li class="list-item">Engineering & Technology</li>
+                                                        <li class="list-item">Open to Chinese nationals</li>
+                                                        <li class="list-item">University of Queensland(UQ)</li>
+                                                        <li class="list-item">Expires in 40days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/chin-family-trust-prize-in-engineering-and-computing" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-4">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>54 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>9 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/lisa.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info">Sandar</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1hr</span>
+                                                    
+                                                      
+                                                      
+                                                    </div>        
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/h.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(127, 31, 223)">Engineering Scholarships</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters</li>
+                                                        <li class="list-item">Chemical Engineering and Civil Engineering</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Manchester</li>
+                                                        <li class="list-item">Deadline varies</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/engineering-the-future-scholarships-at-university-of-manchester" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-2">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>43 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>10 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/7.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                           
+                                            <div>
+                                                      <span class="text-info">Nanda</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">12hr</span>
+                                                    </div>        
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/i.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(131, 31, 232)">International Scholarship</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors, Masters</li>
+                                                        <li class="list-item">All subjects offered by university</li>
+                                                        <li class="list-item">Open to non-EU nationals</li>
+                                                        <li class="list-item">University of West London </li>
+                                                        <li class="list-item">Expiring Today</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/international-ambassador-scholarship-at-university-of-west-london" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-4">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>23 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>20 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/1.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                            
+                                            <div>
+                                                      <span class="text-info">Thura</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1day</span>
+                                                      
+                                            </div>         
+                                            </div>
+                                            <div style="font-size: larger;margin-left: 80%;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/k.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                      color:rgb(175, 26, 221)">International Scholarships</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors</li>
+                                                        <li class="list-item">All subjects offered by the university</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">Coventry University</li>
+                                                        <li class="list-item">Deadline varies</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/coventry-university-london-international-scholarships" >www.scholarship.com</a>
+                                                        </li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-4">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>45 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>15 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/2.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                          
+                                            <div>
+                                                      <span class="text-info">Phyo Lay</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">3omin</span>
+                                                
+                                                     
+                                                      </div>          
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/l.png" alt="" style="width:90px;height:90px">
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(165, 31, 243)">Special Talent Scholarship</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Bachelors, Masters</li>
+                                                        <li class="list-item">All courses offered by the university</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">Canadian University Dubai</li>
+                                                        <li class="list-item">Expries in 162days</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.wemakescholars.com/scholarship/special-talent-scholarship-at-canadian-university-dubai" >www.scholarship.com<a></li>              
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-4">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>44 likes</p>
+                                    </div></i>
+                                    
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>21 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-sm-12 col-xl-12 mb-3 min-h-50">
+                            <div class="bg-white rounded h-100 p-3" style="box-shadow:0px 0px 5px 0px rgba(128, 128, 128, 0.682)">
+                                <div class="row header" style="height:7vh;">
+                                    <div class="col-12 d-flex justify-content-between">
+                                            <div class="me-2 d-flex m-2">
+                                                 <img src="img/4.jpg" alt="" style="height:50px;width:50px;" class="rounded-circle">
+                                        
+                                            <div>
+                                                      <span class="text-info">Thu Thu</span><br>  
+                                                      <span class="text-secondary" style="font-size:14px">1hr</span>
+                                               </div>       
+                                            </div>
+                                            <div style="font-size: larger;"><i class="fas fa-ellipsis-h"></i></div>
+                                    </div>
+                                </div>
+
+                                <div class="row body px-3 mt-4">
+                                          <div class="col-12 d-flex">
+                                                  <div class="me-3" >
+                                                    <img src="img/e.png" alt="" style="width:90px;height:90px">
+                                                    
+                                                  </div>
+                                                  <div class="">
+                                                    <div><span style="margin-left: 20px;justify-content: center;font-size: large;
+                                                    color:rgb(230, 65, 203)">Computer Science</span></div><br>
+                                                    <ul  class="group-list">
+                                                        <li class="list-item">Masters</li>
+                                                        <li class="list-item">Applied Computer Science</li>
+                                                        <li class="list-item">Open to all nationals</li>
+                                                        <li class="list-item">University of Bradford</li>
+                                                        <li class="list-item">Deadline varies!</li>
+                                                        <li class="list-item"><i class="fa fa-link"></i> <a href="https://www.bradford.ac.uk/scholarships/scholarship-for-applied-computer-science-and-artificial-intelligence-msc-2023-24" >www.scholarship.com</a></li>
+
+                                                    </ul>
+                                                  </div>
+                                          </div>
+                                </div>
+
+                                <div class="footer px-2 mt-4">
+                                    <div style="float: left;width: 20%;margin-left: 40px;"><span class="like_count"></span><i class="like"><i class="fa fa-thumbs-up btn"></i></i></a>
+                                        <p>55 likes</p>
+                                    </div></i>
+                                    <i class="fa fa-comment btn" data-bs-toggle="modal" data-bs-target="#post1"></i>
+                                        <p>10 comments</p>
+                                    <div class="modal fade" id="post1" aria-hidden="true">
+                                      <div class="modal-dialog modal-lg">
+                                        <div class="modal-content">
+                                          <div class="modal-header border-0">
+                                                                                     
+                                          </div>
+                                          <div class="modal-body bg-white position-relative overflow-auto" style="height:70vh" >
+                                            lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>lfjlaksjflksj <br>
+
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                               lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+                                                lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                            lfjlaksjflksj <br>
+                                             lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br> lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              lfjlaksjflksj <br>
+                                              
+
+                                           </div>
+                                           <div class="float-start ms-3 border-0 p-3 input-group ">
+                                            <input type="text" placeholder="type comment here.............." class="bg-white  outline-none" style="width:80%;outline:none;border:none;border-bottom:1px solid rgb(84, 84, 226);">
+                                             <i class="fa fa-paper-plane me-5 bg-info rounded-circle p-3" style="font-size:17px"></i>
+                                           </div>
+                                        </div>
+                                      </div>
+
+                                    </div>
+                                    
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        
+                            
+
+                        
+
+                        
+
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Icon Buttons</h6>
+                                <div class="m-n2">
+                                    <button type="button" class="btn btn-square btn-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-secondary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-secondary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-success m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-success m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-danger m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-danger m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-warning m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-warning m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-info m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-info m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-dark m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-dark m-2"><i class="fa fa-home"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Icon Buttons Size</h6>
+                                <div class="m-n2">
+                                    <button type="button" class="btn btn-lg btn-lg-square btn-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-lg btn-lg-square btn-outline-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-square btn-outline-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-sm btn-sm-square btn-primary m-2"><i class="fa fa-home"></i></button>
+                                    <button type="button" class="btn btn-sm btn-sm-square btn-outline-primary m-2"><i class="fa fa-home"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Icon & Text Buttons</h6>
+                                <div class="m-n2">
+                                    <button type="button" class="btn btn-primary m-2"><i class="fa fa-home me-2"></i>Icon Left</button>
+                                    <button type="button" class="btn btn-outline-primary m-2"><i class="fa fa-home me-2"></i>Icon Left</button>
+                                    <button type="button" class="btn btn-light m-2">Icon Right<i class="fa fa-home ms-2"></i></button>
+                                    <button type="button" class="btn btn-outline-primary m-2">Icon Right<i class="fa fa-home ms-2"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Block Buttons</h6>
+                                <div class="m-n2">
+                                    <button class="btn btn-light w-100 m-2" type="button">Button</button>
+                                    <button class="btn btn-outline-primary w-100 m-2" type="button">Button</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Basic Button Group</h6>
+                                <div class="btn-group" role="group">
+                                    <button type="button" class="btn btn-light">Left</button>
+                                    <button type="button" class="btn btn-light">Middle</button>
+                                    <button type="button" class="btn btn-light">Right</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Mixed Button Group</h6>
+                                <div class="btn-group" role="group">
+                                    <button type="button" class="btn btn-danger">Left</button>
+                                    <button type="button" class="btn btn-warning">Middle</button>
+                                    <button type="button" class="btn btn-success">Right</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Outlined Button Group</h6>
+                                <div class="btn-group" role="group">
+                                    <button type="button" class="btn btn-outline-primary">Left</button>
+                                    <button type="button" class="btn btn-outline-primary">Middle</button>
+                                    <button type="button" class="btn btn-outline-primary">Right</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Checkbox Button Group</h6>
+                                <div class="btn-group" role="group">
+                                    <input type="checkbox" class="btn-check" id="btncheck1" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck1">Checkbox 1</label>
+    
+                                    <input type="checkbox" class="btn-check" id="btncheck2" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck2">Checkbox 2</label>
+    
+                                    <input type="checkbox" class="btn-check" id="btncheck3" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck3">Checkbox 3</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Radio Button Group</h6>
+                                <div class="btn-group" role="group">
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                        checked>
+                                    <label class="btn btn-outline-primary" for="btnradio1">Radio 1</label>
+    
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btnradio2">Radio 2</label>
+    
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btnradio3">Radio 3</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Button Toolbar</h6>
+                                <div class="btn-toolbar" role="toolbar">
+                                    <div class="btn-group me-2" role="group" aria-label="First group">
+                                        <button type="button" class="btn btn-primary">1</button>
+                                        <button type="button" class="btn btn-primary">2</button>
+                                        <button type="button" class="btn btn-primary">3</button>
+                                        <button type="button" class="btn btn-primary">4</button>
+                                    </div>
+                                    <div class="btn-group me-2" role="group" aria-label="Second group">
+                                        <button type="button" class="btn btn-secondary">5</button>
+                                        <button type="button" class="btn btn-secondary">6</button>
+                                        <button type="button" class="btn btn-secondary">7</button>
+                                    </div>
+                                    <div class="btn-group" role="group" aria-label="Third group">
+                                        <button type="button" class="btn btn-info">8</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-none col-sm-12 col-xl-6">
+                            <div class="bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Vertical Button Group</h6>
+                                <div class="btn-group-vertical me-2" role="group">
+                                    <button type="button" class="btn btn-primary">Left</button>
+                                    <button type="button" class="btn btn-primary">Middle</button>
+                                    <button type="button" class="btn btn-primary">Right</button>
+                                </div>
+                                <div class="btn-group-vertical" role="group">
+                                    <button type="button" class="btn btn-danger">Left</button>
+                                    <button type="button" class="btn btn-warning">Middle</button>
+                                    <button type="button" class="btn btn-success">Right</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="-d-none col-sm-12 col-xl-6">
+                            <div class="d-none bg-white rounded h-100 p-4">
+                                <h6 class="mb-4">Vertical Button Group (Checkbox & Radio)</h6>
+                                <div class="d-none btn-group-vertical me-2" role="group">
+                                    <input type="checkbox" class="btn-check" id="btncheck1" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck1">Checkbox 1</label>
+    
+                                    <input type="checkbox" class="btn-check" id="btncheck2" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck2">Checkbox 2</label>
+    
+                                    <input type="checkbox" class="btn-check" id="btncheck3" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btncheck3">Checkbox 3</label>
+                                </div>
+                                <div class="d-none btn-group-vertical" role="group">
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                        checked>
+                                    <label class="btn btn-outline-primary" for="btnradio1">Radio 1</label>
+    
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btnradio2">Radio 2</label>
+    
+                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                    <label class="btn btn-outline-primary" for="btnradio3">Radio 3</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="col-4  bg-white d-none d-md-block" >
+                       <div class=" row position-relative overflow-auto"style="height:90vh;">
+                        <i class="list-item">
+                            <div class="btn-group-vertical" role="group" ><br>
+                                
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                    checked>
+                                    
+                                <label class="btn btn-outline-info" for="btnradio1"><img src="img/us.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in United States(US)</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio2"><img src="img/uk.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in United Kindom(UK)</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio3"><img src="img/france.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in France University</label><br>
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                    checked>
+                                <label class="btn btn-outline-info" for="btnradio1"><img src="img/canada.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Canada University</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio2"><img src="img/australia.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Australia University</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio3"><img src="img/france.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in France University</label><br>
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                    checked>
+                                <label class="btn btn-outline-info" for="btnradio1"><img src="img/italy.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Italy University</label ><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio2"><img src="img/sweden.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Sweden University</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio3"><img src="img/netherland.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Netherlands University</label><br>
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                    checked>
+                                <label class="btn btn-outline-info" for="btnradio1"><img src="img/japan.png" alt="" style="width:30px;height:20px;  float: left;">  Scholarships in Japan University</label><br>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                <label class="btn btn-outline-info" for="btnradio2"><img src="img/india.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Indaia University</label><br>
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                checked>
+                            <label class="btn btn-outline-info" for="btnradio1"><img src="img/china.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in China University</label><br>
+
+                            <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                            <label class="btn btn-outline-info" for="btnradio2"><img src="img/singapore.png" alt="" style="width:30px;height:30px; float: left;">  Scholarships in Singapore University</label><br>
+
+                            <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                            <label class="btn btn-outline-info" for="btnradio3"><img src="img/korea.png" alt="" style="width:30px;height:20px; float: left;">  Scholarships in Korea University</label><br>
+
+                            </div>
+                      
+                        </i>
+                        </div>
+                       
+                    </div>
+
+                </div>
+            </div>
+           
+        
+            <!-- Footer End -->
+        </div>
+        <!-- Content End -->
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+     <script src="js/main.js"></script>
+    <script type="text/javascript">
+        var like=0;
+        document.querySelector(".like").addEventListener('click',function(){
+           like+=1;
+           document.querySelector(".like_count").innerHTML = like;
+        })
+        // document.getElementById("link").onclick = function(){myFunction()};
+        // function myFunction(){
+        //   document.getElementById("link").
+        // }
+        var tg=document.getElementById("show");
+        var btn=document.getElementById("link");
+        btn.onclick = function(){
+    if(tg.style.display !== "none")
+    {
+      tg.style.display="none";
+    }
+    else{
+      tg.style.display="block";
+    }
+    
+        };
+    
+        for (var i = 0; i < comments.length; i++) {
+      var comment = comments[i];
+      var commentDiv = document.createElement("div");
+      commentDiv.className = "border p-2 mb-2 rounded";
+      commentDiv.innerHTML = `<i class="fas fa-user-circle" style="font-size: 20px; margin-right: 10px;"></i>
+        <strong>${comment.username}</strong>: ${comment.text}
+        <button class="btn btn-link btn-sm" onclick="replyTo('${comment.username}')">Reply</button>
+        <button class="btn btn-link btn-sm" onclick="editComment('${comment.username}')">Edit</button>
+        <button class="btn btn-link btn-sm" onclick="deleteComment('${comment.username}')">Delete</button>`;
+
+      chatWall.appendChild(commentDiv);
+    }
+    // Function to toggle heart icon and update heart count
+  function toggleHeart(heartIcon, pageIndex, photoIndex) {
+    // Ensure that the heartIcon is an element with the class "heart-icon"
+    if (!heartIcon || !heartIcon.classList.contains("heart-icon")) {
+      console.error("Invalid heart icon element");
+      return;
+    }
+
+    // Get the heart count element associated with this heart icon
+    var heartCountElement = heartIcon.nextElementSibling;
+    if (!heartCountElement || heartCountElement.id !== "heartCount") {
+      console.error("Invalid heart count element");
+      return;
+    }
+
+    // Get the current heart count value for the photo box
+    var currentHeartCount = heartCounts[pageIndex][photoIndex];
+
+    // Check if the heart icon is filled or empty
+    var isFilledHeart = heartIcon.classList.contains("far");
+
+    // Toggle the heart icon's class to switch between filled and empty heart
+    heartIcon.classList.toggle("fas"); // Font Awesome solid heart icon
+    heartIcon.classList.toggle("far"); // Font Awesome regular heart icon
+
+    // Update the heart count based on the toggle action
+    if (isFilledHeart) {
+      // Heart was filled, decrement the count
+      heartCountElement.textContent = currentHeartCount + 1;
+      heartCounts[pageIndex][photoIndex] = currentHeartCount + 1;
+      
+    } else {
+      // Heart was empty, increment the count
+      heartCountElement.textContent = currentHeartCount - 1;
+      heartCounts[pageIndex][photoIndex] = currentHeartCount - 1;
+    }
+  }
+
+  // Function to get the current page index
+  function getCurrentPageIndex() {
+    var currentPage = document.querySelector(".page:not([style='display: none;'])");
+    return Array.from(currentPage.parentNode.children).indexOf(currentPage);
+  }
+
+  // Attach event listener to the photo containers to open the modal
+  var photoContainers = document.getElementsByClassName("photo-container");
+  for (var i = 0; i < photoContainers.length; i++) {
+    var photoContainer = photoContainers[i];
+    photoContainer.addEventListener("click", function () {
+      var photoIndex = Array.from(this.parentNode.children).indexOf(this);
+      openModal(getCurrentPageIndex(), photoIndex);
+      updateViewCount(getCurrentPageIndex(), photoIndex);
+      appendComments(getCurrentPageIndex(), photoIndex);
+    });
+  }
+
+  renderPhotoBoxes();
+  updatePhotoBoxes();
+  window.addEventListener("resize", updatePhotoBoxes);
+
+
+  $('#chatbox').on("keydown",function(e){
+   
+       if(e.key=="Enter" ||e.key=="13"){
+  alert("F:Jlkjl")
+       }
+  })
+
+
+
+        </script>
+</body>
+
+</html>

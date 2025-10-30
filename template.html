@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+
+    <link href="css/template.css" rel="stylesheet">
+    <style>
+      .modal-body {
+  color: white;
+}
+  .modal-content {
+    border-radius: 20px; /* Adjust the value to change the amount of rounding */
+    background-image: url('p.gif');/* Replace 'your-galaxy-image-url.jpg' with the actual URL of your galaxy image */
+  background-color: pink;
+  background-size: cover;
+  background-repeat: no-repeat;
+  }
+
+
+/* Custom styles for the close button */
+.modal-header .btn-close {
+  color: white;
+  font-size: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+}
+
+/* Custom styles for the close button on hover */
+.modal-header .btn-close:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+      <!-- Sidebar Start -->
+      <div class="sidebar pe-6 pb-3">
+        <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+    
+          <nav class="navbar bg-white navbar-dark">
+              <div class="d-flex align-items-center ms-4 mb-4">
+                <div class="position-relative">
+                   <a href="profile.html"> <img class="rounded-circle" src="assets/images/gallery/shen.jpg" alt="" style="width: 40px; height: 40px;"></a>
+                    <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                </div>
+                <div class="ms-3">
+                  <h4 class="text-secondary mb-0">April Moe</h4>
+                </div>
+            </div>
+              <div class="navbar-nav w-100">
+                <a href="info.html" class="nav-item nav-link"><i class="fa fa-user me-2"></i>Profile</a>
+                  <a href="newsfeed.html" class="nav-item nav-link"><i class="fas fa-newspaper fa-lg me-2"></i>News Feed</a>
+                  <a href="announcement_user.html" class="nav-item nav-link"><i class="fas fa-bullhorn me-2"></i>Announcement</a>
+                 <a href="Scholarship.html" class="nav-item nav-link"><i class="fas fa-graduation-cap me-2"></i>Scholarship</a>
+                 <a href="library-html.html" class="nav-item nav-link"><i class="fas fa-book me-2"></i>Library</a>
+                 <a href="template.html" class="nav-item nav-link active" style=" box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);"><i class="fas fa-file-alt me-2"></i>Template</a>
+                  <div class="nav-item dropdown">
+                    <a href="#" class="nav-item nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fas fa-users me-2"></i>Club</a>
+                    <div class="dropdown-menu bg-transparent border-0">
+                      <a href="club.html" class="dropdown-item"><i class="fas fa-user-friends me-2"></i>Club</a>
+                      <a href="joined.html" class="dropdown-item"><i class="fas fa-user-check me-2"></i>Joined Club</a>
+                      <a href="joined.html" class="dropdown-item"><i class="fas fa-user-edit me-2 active"></i>Create Club</a>
+                  </div>
+                </div>   
+                  <a href="user_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>logout</a>
+              </div>
+          </nav>
+      </div>
+      <!-- Sidebar End -->
+  
+  
+          <!-- Content Start -->
+          <div class="content">
+              <!-- Navbar Start -->
+              <nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-4 py-0">
+              
+                <a href="#" class="sidebar-toggler text-light flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <form class="d-none d-md-flex ms-4">
+                    <input class="form-control bg-white btn-outline-info border-0" type="search" placeholder="Search">
+                </form>
+                <div class="navbar-nav align-items-center ms-auto">
+                  <div class="nav-item">
+                    <a href="post_form.html" class="nav-link">
+                        <i class="fa fa-upload me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex text-white">Post</span>
+                    </a>
+                </div>
+                  <div class="nav-item">
+                    <a href="chatpage.html" class="nav-link">
+                        <i class="fa fa-envelope me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex text-white">Message</span>
+                    </a>
+                </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+                            <i class=" nav-link fa fa-bell me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex text-white">Notification</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                                <small>1 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                                <small>10 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                                <small>15 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">See all notifications</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+              <!-- Navbar End -->
+
+
+            <!-- Button Start -->
+            <div class="container-fluid px-4">
+              <div class="category-bar mb-3 ">
+                    <div class="category-bar__items">
+                      <div class="category-bar__item active" onclick="showPage('page0')">Today</div>
+                      <div class="category-bar__item" onclick="showPage('page1')">HTML</div>
+                      <div class="category-bar__item" onclick="showPage('page2')">CSS</div>
+                      <div class="category-bar__item" onclick="showPage('page3')">JavaScript</div>
+                      <div class="category-bar__item" onclick="showPage('page4')">Flutter</div>
+                      <div class="category-bar__item" onclick="showPage('page5')">Python</div>
+                      <div class="category-bar__item" onclick="showPage('page6')">Bootstrap</div>
+                      <div class="category-bar__item" onclick="showPage('page7')">React</div>
+                      <div class="category-bar__item" onclick="showPage('page8')">Angular</div>
+                      <div class="category-bar__item" onclick="showPage('page9')">PHP</div> 
+                     </div>
+                  </div>
+              
+                  <div id="page-container" class="row position-relative " style="height: 80vh;">
+                    <div class="col-12">
+                    <div id="page0" class="page overflow-auto  active">
+                      <div id="horizon0" style="width:100%"></div>
+                      
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                    </div><!-- end of page0 -->
+                  
+                    <div id="page1" class="page overflow-auto">
+                      <div id="horizon1" style="width:100%"></div>
+                    
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                    </div><!-- end of page1 -->
+                  
+                    <div id="page2" class="page overflow-auto">
+                      <div id="horizon2" style="width:100%"></div>
+                    
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                    </div><!-- end of page2 -->
+                  
+                    <div id="page3" class="page overflow-auto">
+                      <div id="horizon3" style="width:100%"></div>
+                    
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                    </div><!-- end of page3 -->
+                  
+                  
+                  <div id="page4" class="page overflow-auto">
+                    <div id="horizon4" style="width:100%"></div>
+                  
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                  </div><!-- end of page4 -->
+
+                  <div id="page5" class="page overflow-auto">
+                    <div id="horizon5" style="width:100%"></div>
+                  
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                  </div><!-- end of page5 -->
+
+                  <div id="page6" class="page overflow-auto">
+                    <div id="horizon6" style="width:100%"></div>
+                  
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                  </div><!-- end of page6 -->
+
+                  <div id="page7" class="page overflow-auto">
+                    <div id="horizon7" style="width:100%"></div>
+                  
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                  </div><!-- end of page7 -->
+
+                  <div id="page8" class="page overflow-auto">
+                    <div id="horizon8" style="width:100%"></div>
+                 
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                  </div><!-- end of page8 -->
+                
+
+                <div id="page9" class="page overflow-auto">
+                  <div id="horizon9" style="width:100%"></div>
+                
+        <div class="d-flex justify-content-center mt-3">
+          <nav aria-label="Page navigation example">
+            <ul class="pagination text-info">
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous" id="previousPage"  style="color: black;">
+                  <span aria-hidden="true">&laquo;</span>
+                  <span class="sr-only">Previous</span>
+                </a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink1" style="color: black;">1</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink2" style="color: black;">2</a></li>
+              <li class="page-item"><a class="page-link" href="#" id="pageLink3"  style="color: black;">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next" id="nextPage"  style="color: black;">
+                  <span aria-hidden="true">&raquo;</span>
+                  <span class="sr-only">Next</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+                </div><!-- end of page9 -->
+
+                </div>
+              </div>
+              
+            </div>
+            <!-- Button End -->
+
+
+            
+        </div>
+        <!-- Content End -->
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/tmain.js"></script>
+     <script>
+     var imgPopular = ["1.jpg", "22.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg", "7.jpg", "8.png","9.jpg", "10.jpg", "11.jpg", "12.jpg", "13.jpg", "14.jpg", "15.png", "16.jpg", "17.jpg", "18.jpg", "19.jpg", "20.jpg", "21.jpg", "22.jpg"];
+    var imgHTML = ["5.jpg", "6.jpg", "7.jpg","8.png", "41.png", "10.jpg", "11.jpg", "13.jpg","47.jpg",];
+    var imgCSS = ["1.jpg", "2.jpg", "3.jpg","4.jpg", "19.jpg", "22.jpg", "10.jpg", "5.jpg",];
+    var imgJavaScript = ["22.jpg", "20.jpg","19.jpg", "45.jpg", "17.jpg", "16.jpg","15.png", "14.jpg", "18.jpg",];
+    var imgFlutter = ["29.jpg", "30.jpg", "28.jpg","27.jpg", "26.jpg", "25.jpg","24.jpg", "23.jpg", "22.jpg"];
+    var imgPython = ["50.jpg","11.jpg","12.jpg", "13.jpg", "43.jpg","15.png","16.jpg", "17.jpg", "18.jpg","19.jpg","20.jpg"];
+    var imgBootstrap = ["47.jpg","31.jpg","42.jpg", "33.jpg", "34.jpg","35.jpg","36.jpg", "20.jpg", "24.jpg","19.jpg","17.jpg", "9.jpg", "14.jpg"];
+    var imgReact = ["15.png","16.jpg", "17.jpg", "46.jpg","19.jpg","20.jpg", "21.jpg", "22.jpg","23.jpg","24.jpg", "25.jpg", "26.jpg"];
+    var imgAngular = ["48.jpg","24.jpg","44.jpg", "25.jpg", "26.jpg","30.jpg","31.jpg", "3.jpg", "21.jpg"];
+    var imgPhp = ["49.jpg","15.png","16.jpg", "17.jpg", "18.jpg","19.jpg","20.jpg", "21.jpg", "22.jpg","23.jpg","24.jpg", "25.jpg", "26.jpg"];
+    
+    var profileDetailsPopular = [
+   "A responsive video gallery template with a large video banner.",
+      "A simple, photo-oriented landing page with a lightbox gallery.",
+      "A super slick landing page with a parallax (!!!) banner carousel.",
+      "A super simple single pager for whatever cool thing you're launching.",
+      "A simple, minimalistic landing page ideal for businesses doing business-like things. ",
+      "An awesome photo gallery template built around a masonry-style grid.",
+      "A unique, fully responsive gallery template (with a functional lightbox)",
+      "A simple, one-page portfolio design with a fully functional lightbox.",
+      "A slick landing page with clean lines and a minimalistic look and feel.",
+      "A full responsive video gallery template with a functional video lightbox.",
+      "A clean business-oriented template with a video banner.",
+      "Just a crisp, modern landing page template ideal for businesses and corporations.",
+      "Just a crisp, modern landing page template ideal for businesses and corporations.",
+      "A cool presentation-style template with big images and scroll effects.",
+      "A cool presentation-style template with big images and scroll effects.",
+      "A cool presentation-style template with big images and scroll effects.",
+      "A cool presentation-style template with big images and scroll effects.",
+      "A cool presentation-style template with big images and scroll effects.",
+      "A cool presentation-style template with big images and scroll effects.",
+    ];
+    
+    var profileDetailsHTML = [
+    "A simple, one-page portfolio design with a fully functional lightbox.",
+      "A slick landing page with clean lines and a minimalistic look and feel.",
+      "A full responsive video gallery template with a functional video lightbox.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+    ];
+      
+    var profileDetailsCSS = [
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      // Add more profile details for the HTML category
+    ];
+    
+   var profileDetailsJavaScript=[ "A responsive video gallery template with a large video banner.",
+      "A simple, photo-oriented landing page with a lightbox gallery.",
+      "A super slick landing page with a parallax (!!!) banner carousel.",
+      "A super simple single pager for whatever cool thing you're launching.",];
+
+      var profileDetailsPython=["A slick landing page with clean lines and a minimalistic look and feel.",
+      "A full responsive video gallery template with a functional video lightbox.",
+      "A clean business-oriented template with a video banner.",
+      "Just a crisp, modern landing page template ideal for businesses and corporations.","A slick landing page with clean lines and a minimalistic look and feel.",
+      "A full responsive video gallery template with a functional video lightbox.",
+      "A clean business-oriented template with a video banner.",
+      "Just a crisp, modern landing page template ideal for businesses and corporations."];
+      
+      var profileDetailsBootstrap=[ "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+    ];
+    
+    var profileDetailsAngular=[      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",];
+      
+      var profileDetailsFlutter=[      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",];
+   
+      var profileDetailsReact=[      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",];
+     
+      var profileDetailsPhp=[      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",
+      "This is the profile details and related contents for Photo 1 in the HTML category.",
+      "This is the profile details and related contents for Photo 2 in the HTML category.",
+      "This is the profile details and related contents for Photo 3 in the HTML category.",];
+     
+     var realNames = [
+      ["Jinny","Moe Sat","Thet Paing Phyo","Khin Myo","San San","May Bo","Sue ","Johny","DK","Ei Phyu","Sandar","Shwe Yi","Nandar","Thansin","Phoo Myat","Nway Nway","Swe Swe Than","Aye Aye ","Su Myat Paing","Ki Ki","Mi Kyawl","Ei Chaw Phyi"],
+     ["Jinny","Ei Phyu","Khin Myo","San San","Johnny","Sue ","Luke","Pauk Si","Cake"],
+     ["Moe Sat","Khin Myo","San San","Johnny","Sue ","Kyaw gyi","Arkar","Zeyar"],
+     ["May Bo","Moe Sat","Htoo Htoo","Ahant Min Nyi","Nyan Linn","Ye yint ","Hein Khant","Yati","Thet Hnin"],
+     ["Khin Myo","Chaw Kalyar","Chit Tee","San San","Mello","Thu Ya ","Moe Myint","Aye Myat","Kayang"],
+     ["Thet Paing Phyo","Moe Sat","Khin Myo","San San","Johnny","Sue ","Choco Pie","Sit Sit","Yam Yam","Kaung Kaung","Wang Hao"],
+     ["Gun","Chimmon","Khin Myo","San San","Offet","Sue ","Bright","Win","Joshua","Scoup","April Moe","Thae Su","Mi Mi"],
+     ["Ei Mon","Moe Sat","Ma Di","Khant Khant","Johnny","Sue","Kham","Aung Naing","Chit Hein","Phyo Thet Swe","Nay Nay","Min Khant"],
+     ["Jinny","Moe Sat","Khin Myo","San San","Johnny","Sue","Aung Pyae Paing","Oak Soe Khant","Maw Gyi"],
+     ["Jinny","Moe Sat","Khin Myo","San San","Johnny","Sue","Kaung Khant","Kaung Thant","Aung Khant","Si Thu ","Lwin Gyi","Kyaw Gyi","Mu tu"],
+
+    ];
+
+var realTime = [
+["2 min ago","5 min ago","30 min ago","35 min ago","59 min ago","1 hr ago","15 min ago ","2 hr ago","3 hr ago","4 hr ago","5 hr ago","6 hr ago","7 hr ago","8 hr ago","9 hr ago","2 hr ago","18 hr ago","19 hr ago ","20  hr ago ","21 hr ago ","22 hr ago ","23 hr ago "],
+     ["2 min ago","2 day ago","4 hr ago","5 min ago","6 sec ago","1 min ago ","6 hr ago","7 min ago","1 sec ago"],
+     ["1 hr ago","2 min ago","4 hr ago ","6 sec ago","4 hr ago ","10 sec ago","8 hr ago ","9 hr ago"],
+     ["2 day ago","1 day ago ","7 day ago","6 min ago","4 hr ago","10 min ago ","3 min ago","4 sec ago"," 5 hr ago"],
+     ["20 min ago","5 hr ago","2 min ago","54 min ago","12 min ago","36 sec ago ","1 yr ago","3 month ago","4 hr ago"],
+     ["6 hr ago","5 month ago","5 day ago","6 min ago","14 min ago","","8 month ago","56 sec ago","4 hr ago","4 day ago","7 min ago"],
+     ["5 day ago","2 min ago","8 day ago","30 min ago","9 sec ago","8 day ago","1 month ago","1 min ago","4 hr ago","5 min ago","7 day ago","6 day ago","1 min ago"],
+     ["7 hr ago","4 hr ago","5 day ago","7 sec ago","4 min ago","7 day ago","27 min ago","5 month ago","2 sec ago","4 hr ago","9 hr ago","6 day ago"],
+     ["2 min ago","7 min ago","4 hr ago","8 day day","9 sec ago","5 min ago","39 sec ago","23 min ago","7 min ago"],
+     ["4 hr ago","7 hr ago","2 min ago","6 day ago","1 day ago","7 min ago","34 min ago","2 hr ago","21 sec ago","9 hr ago ","2 min ago","9 day ago","3 day ago"],
+
+];
+var CommentsByPage = [
+  // Page 0 - Most Popular
+  [
+    // Comments for Photo 1
+    [
+      { user: "User1", text: "Awesome photo!", timestamp: Date.now() },
+      { user: "User2", text: "Great work!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User3", text: "Nice job!", timestamp: Date.now() },
+      { user: "User1", text: "Love it!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 0
+  ],
+  // Page 1 - HTML
+  [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 1
+  ],
+  // Page 2 - CSS
+  [
+    // Comments for Photo 1
+    [
+      { user: "User1", text: "Awesome photo!", timestamp: Date.now() },
+      { user: "User2", text: "Great work!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User3", text: "Nice job!", timestamp: Date.now() },
+      { user: "User1", text: "Love it!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 0
+  ],
+  // Page 3 - JAVA SCRIPT
+  [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 1
+  ],
+  // Page 4 -FLUTTER
+  [
+    // Comments for Photo 1
+    [
+      { user: "User1", text: "Awesome photo!", timestamp: Date.now() },
+      { user: "User2", text: "Great work!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User3", text: "Nice job!", timestamp: Date.now() },
+      { user: "User1", text: "Love it!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 0
+  ],
+  // Page 5 -PYTHON
+  [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 1
+  ],
+  // Page 6 - BOOTSTRAP
+  [
+    // Comments for Photo 1
+    [
+      { user: "User1", text: "Awesome photo!", timestamp: Date.now() },
+      { user: "User2", text: "Great work!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User3", text: "Nice job!", timestamp: Date.now() },
+      { user: "User1", text: "Love it!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 0
+  ],
+  // Page 7 - REACT
+  [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 1
+  ],
+ // Page 8 - ANGULAR
+ [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    // ... Add more comments for other photos on Page 1
+  ],
+  // Page 9 - PHP
+ [
+    // Comments for Photo 1
+    [
+      { user: "User4", text: "Impressive HTML!", timestamp: Date.now() },
+      { user: "User2", text: "Well done!", timestamp: Date.now() },
+    ],
+    // Comments for Photo 2
+    [
+      { user: "User1", text: "Nice design!", timestamp: Date.now() },
+      { user: "User5", text: "Good job!", timestamp: Date.now() },
+    ],
+    
+  ],
+  
+];
+
+// Initialize view counts with specific numbers
+var defaultViewCounts = [
+  [15, 23, 10, 15, 28, 12, 20, 16, 19, 14, 17, 11, 18, 12, 13, 16, 11, 14, 19, 17],  //page0
+  [32, 28, 16, 14, 19, 12, 17, 15, 11, 15, 14, 49, 10, 21, 16, 27, 18, 32, 13, 20],  //page1
+  [15, 47, 51, 14, 18, 24, 10, 16, 20, 14, 67, 34, 19, 54, 91, 17, 13, 12, 18, 11],//page2
+  [15, 23, 10, 15, 28, 12, 20, 16, 19, 14, 17, 11, 18, 12, 13, 16, 11, 14, 19, 17],  //page3
+  [32, 28, 16, 14, 19, 12, 17, 15, 11, 15, 14, 49, 10, 21, 16, 27, 18, 32, 13, 20],  //page4
+  [15, 47, 51, 14, 18, 24, 10, 16, 20, 14, 67, 34, 19, 54, 91, 17, 13, 12, 18, 11],//page5
+  [15, 23, 10, 15, 28, 12, 20, 16, 19, 14, 17, 11, 18, 12, 13, 16, 11, 14, 19, 17],  //page6
+  [32, 28, 16, 14, 19, 12, 17, 15, 11, 15, 14, 49, 10, 21, 16, 27, 18, 32, 13, 20],  //page7
+  [15, 47, 51, 14, 18, 24, 10, 16, 20, 14, 67, 34, 19, 54, 91, 17, 13, 12, 18, 11],//page8
+  [15, 47, 51, 14, 18, 24, 10, 16, 20, 14, 67, 34, 19, 54, 91, 17, 13, 12, 18, 11],//page9
+]   
+  
+  var defaultHeartCounts = [
+    [5, 8, 3, 6, 10, 4, 8, 5, 7, 2, 9, 3, 7, 2, 4, 6, 1, 2, 5, 3],//page0
+    [8, 4, 2, 1, 6, 0, 3, 5, 1, 0, 4, 12, 0, 1, 6, 8, 5, 8, 2, 4], //page1
+    [3, 6, 7, 2, 4, 7, 1, 4, 5, 3, 10, 5, 6, 11, 9, 2, 1, 1, 4, 2], //page2
+    [5, 8, 3, 6, 10, 4, 8, 5, 7, 2, 9, 3, 7, 2, 4, 6, 1, 2, 5, 3], //page3
+    [8, 4, 2, 1, 6, 0, 3, 5, 1, 0, 4, 12, 0, 1, 6, 8, 5, 8, 2, 4], //page4
+    [3, 6, 7, 2, 4, 7, 1, 4, 5, 3, 10, 5, 6, 11, 9, 2, 1, 1, 4, 2],//page5
+    [5, 8, 3, 6, 10, 4, 8, 5, 7, 2, 9, 3, 7, 2, 4, 6, 1, 2, 5, 3], //page6
+    [8, 4, 2, 1, 6, 0, 3, 5, 1, 0, 4, 12, 0, 1, 6, 8, 5, 8, 2, 4],//page7
+      [3, 6, 7, 2, 4, 7, 1, 4, 5, 3, 10, 5, 6, 11, 9, 2, 1, 1, 4, 2],//page8
+      [5, 8, 3, 6, 10, 4, 8, 5, 7, 2, 9, 3, 7, 2, 4, 6, 1, 2, 5, 3], //page9
+    ];
+  var viewCounts = defaultViewCounts.slice();
+  var heartCounts = defaultHeartCounts.slice();
+  var clickedPhotos = new Array(imgPopular.length).fill(false);
+
+  // Call the renderPhotoBoxes function to display the gallery
+  renderPhotoBoxes();
+
+  function updateViewCount(pageIndex, photoIndex) {
+    if (!clickedPhotos[photoIndex]) {
+      var countElement = document.querySelector(
+        `#horizon${pageIndex} .photo-container:nth-child(${photoIndex + 1}) .view-count`
+      );
+      viewCounts[pageIndex][photoIndex]++;
+      countElement.textContent = viewCounts[pageIndex][photoIndex];
+      clickedPhotos[photoIndex] = true;
+    }
+  }
+
+  var photoBoxCount = 3; // Default number of photo boxes per row
+
+  function updatePhotoBoxes() {
+    var screenWidth = window.innerWidth;
+
+    if (screenWidth >= 570) {
+      photoBoxCount = 3;
+    } else if (screenWidth >= 380 && screenWidth < 570) {
+      photoBoxCount = 2;
+    } else {
+      photoBoxCount = 1;
+    }
+
+    renderPhotoBoxes(photoBoxCount);
+  }
+
+  function showPage(page) {
+    var pageContainer = document.getElementById("page-container");
+    var pages = pageContainer.getElementsByClassName("page");
+
+    for (var i = 0; i < pages.length; i++) {
+      pages[i].style.display = "none";
+    }
+
+    var categoryBarItems = document.getElementsByClassName("category-bar__item");
+
+    for (var j = 0; j < categoryBarItems.length; j++) {
+      if (categoryBarItems[j].getAttribute("onclick") === `showPage('${page}')`) {
+        // Add the "active" class to the clicked category bar item
+        categoryBarItems[j].classList.add("active");
+      } else {
+        // Remove the "active" class from other category bar items
+        categoryBarItems[j].classList.remove("active");
+      }
+    }
+
+    var selectedPage = document.getElementById(page);
+    selectedPage.style.display = "block";
+
+    renderPhotoBoxes();
+  }
+
+  function renderPhotoBoxes() {
+    // Get the current page and its index
+    var currentPage = document.querySelector(".page:not([style='display: none;'])");
+    var currentPageIndex = Array.from(currentPage.parentNode.children).indexOf(currentPage);
+
+    // Get the horizon container for the current page
+    var horizonId = "horizon" + currentPageIndex;
+    var horizon = document.getElementById(horizonId);
+    horizon.innerHTML = '';
+
+    // Initialize variables for data related to the current page
+    var selectedImages;
+    var profileDetails;
+    var currentPageViewCounts;
+    var currentHeartCount;
+var currentName;
+var currentTime;
+    // Use a switch statement to set the data based on the current page index
+    switch (currentPageIndex) {
+    case 1:
+      selectedImages = imgHTML;
+      profileDetails = profileDetailsHTML;
+      currentPageViewCounts = defaultViewCounts[1];
+      currentHeartCount = heartCounts[1];
+      currentName=realNames[1];
+      currentTime=realTime[1];
+      break;
+    case 2:
+      selectedImages = imgCSS;
+      profileDetails = profileDetailsCSS;
+      currentPageViewCounts = defaultViewCounts[2];
+      currentHeartCount = heartCounts[2];
+      currentName=realNames[2];
+      currentTime=realTime[2];
+      break;
+    case 3:
+      selectedImages = imgJavaScript;
+      profileDetails = profileDetailsJavaScript;
+      currentPageViewCounts = defaultViewCounts[3];
+      currentHeartCount = heartCounts[3];
+      currentName=realNames[3];
+      currentTime=realTime[3];
+      break;
+    case 4:
+      selectedImages = imgFlutter;
+      profileDetails = profileDetailsFlutter;
+      currentPageViewCounts = defaultViewCounts[4];
+      currentHeartCount = heartCounts[4];
+      currentName=realNames[4];
+      currentTime=realTime[4];
+      break;
+    case 5:
+      selectedImages = imgPython;
+      profileDetails = profileDetailsPython;
+      currentPageViewCounts = defaultViewCounts[5];
+      currentHeartCount = heartCounts[5];
+      currentName=realNames[5];
+      currentTime=realTime[5];
+      break;
+    case 6:
+      selectedImages = imgBootstrap;
+      profileDetails = profileDetailsBootstrap;
+      currentPageViewCounts = defaultViewCounts[6];
+      currentHeartCount = heartCounts[6];
+      currentName=realNames[6];
+      currentTime=realTime[6];
+      break;
+    case 7:
+      selectedImages = imgReact;
+      profileDetails = profileDetailsReact;
+      currentPageViewCounts = defaultViewCounts[7];
+      currentHeartCount = heartCounts[7];
+      currentName=realNames[7];
+      currentTime=realTime[7];
+      break;
+    case 8:
+      selectedImages = imgAngular;
+      profileDetails = profileDetailsAngular;
+      currentPageViewCounts = defaultViewCounts[8];
+      currentHeartCount = heartCounts[8];
+      currentName=realNames[8];
+      currentTime=realTime[8];
+      break;
+      case 9:
+  selectedImages = imgPhp;
+  profileDetails = profileDetailsPhp;
+  currentPageViewCounts = defaultViewCounts[9];
+  currentHeartCount = heartCounts[9];
+  currentName=realNames[9];
+  currentTime=realTime[9];
+  break;
+
+    default:
+      selectedImages = imgPopular;
+      profileDetails = profileDetailsPopular;
+      currentPageViewCounts = defaultViewCounts[0];
+      currentHeartCount = heartCounts[0];
+      currentName=realNames[0];
+      currentTime=realTime[0];
+      break;
+  }
+
+
+    // Get the total number of photo boxes for the current page
+    var totalPhotoBoxes = selectedImages.length;
+    var photoContainers = [];
+
+    // Loop through each photo box and create its content
+    for (var i = 0; i < totalPhotoBoxes; i++) {
+      // Set the initial view count for each photo box
+      viewCounts[currentPageIndex][i] = currentPageViewCounts[i];
+
+      // Create the photo container
+      var photoContainer = document.createElement("div");
+      photoContainer.className = "photo-container col-6 col-sm-4 col-md-3"; // Use Bootstrap grid classes for responsiveness
+      photoContainer.style.padding = '2px';
+      
+      // Create the photo box
+      var photoBox = document.createElement("div");
+      photoBox.className = "photo-box ";
+      photoBox.style.margin = "0";
+      photoBox.style.padding = "0";
+
+      // Populate the content of the photo box
+      photoBox.innerHTML = `
+        <div class="user-detail col-11">
+          <div class="d-flex justify-content-between " >
+          <div class="user-icon">
+            <i class="fas fa-user-circle"></i>
+            <div class="username">${currentName[i]}</div>
+          </div>
+          <div>${currentTime[i]}</div>
+          </div>
+        </div>
+        <img src="template_image/${selectedImages[i]}" alt="Photo">
+        <div class="icons" style="color: black;">
+          <div class="row">
+            <div class="col-9 col-md-9 col-sm-8">
+              <i class="fas fa-eye" ></i>
+              <span class="view-count" id="view-count">${viewCounts[currentPageIndex][i]}</span>
+            </div>
+            <div class="col-3 col-md-3 col-sm-4">
+              <i class="heart-icon far fa-thumbs-up"  onclick="toggleHeart(this, ${currentPageIndex}, ${i})"></i>
+              <span id="heartCount">${currentHeartCount[i]}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="overlay " >
+        <div class="d-flex align-items-center justify-content-center" style="min-height: 100vh;">
+          <div id="myModal${currentPageIndex}-${i}" class="modal">
+            <div class="modal-content" style="background-color:white">
+              <span class="close-button">&times;</span>
+              <div class="profile-section">
+                <div class="profile-image">
+                  <img src="template_image/${selectedImages[i]}" alt="Profile Image">
+                </div>
+                <div class="profile-actions">
+                  <button class="save-button"><i class="fas fa-save"></i></button>
+                  <button class="like-button"><i class="far fa-thumbs-up" onclick="toggleHeart(this)"></i></button>
+                </div>
+              </div>
+              <h3 style="color:green">Template Details</h3>
+              <p>${profileDetails[i]}</p>
+              <a href="/html/templated-radius.zip" class="download-button" download>
+                <i class="fas fa-download"></i> Download
+              </a>
+              <div class="container mt-4">
+    <div class="row">
+      <div class="col-12">
+        <div id="chat-box">
+          <!-- Existing comments -->
+          <div class="border p-2 mb-2 rounded"> <i class="fas fa-user-circle" style="font-size: 20px; margin-right: 10px;"></i>
+           <strong>User1</strong>: Hello, this is the first comment.<br> <button class="btn btn-link btn-sm" onclick="replyTo('User1')">Reply</button> <button class="btn btn-link btn-sm" onclick="editComment('User1')">Edit</button> <button class="btn btn-link btn-sm" onclick="deleteComment('User1')">Delete</button></div>
+          <div class="border p-2 mb-2 rounded"> <i class="fas fa-user-circle" style="font-size: 20px; margin-right: 10px;"></i>
+           <strong>User2</strong>: Hi, User1! This is the second comment. <br><button class="btn btn-link btn-sm" onclick="replyTo('User2')">Reply</button> <button class="btn btn-link btn-sm" onclick="editComment('User2')">Edit</button> <button class="btn btn-link btn-sm" onclick="deleteComment('User2')">Delete</button></div>
+          <div class="border p-2 mb-2 rounded"> <i class="fas fa-user-circle" style="font-size: 20px; margin-right: 10px;"></i>
+           <strong>User1</strong>: Nice! This is the third comment.<br> <button class="btn btn-link btn-sm" onclick="replyTo('User1')">Reply</button> <button class="btn btn-link btn-sm" onclick="editComment('User1')">Edit</button> <button class="btn btn-link btn-sm" onclick="deleteComment('User1')">Delete</button></div>
+        </div>
+        <div class="row">
+          <div class="col-9">
+            <div class="mb-3">
+              <input type="text" class="form-control" id="comment" placeholder="Type your comment..." style="background-color:white;color:black;" required>
+            </div>
+          </div>
+          <div class="col-3">
+            <button type="button" class="btn btn-primary btn-block" style="background-color:blue" onclick="addComment()"><i class="fas fa-paper-plane"></i></button>
+          </div>
+      </div>
+    `;    
+    photoContainer.appendChild(photoBox);
+    photoContainers.push(photoContainer);
+   // Attach event listener to open the modal when the photo container is clicked
+function openModalForPhotoContainer(photoContainer, pageIndex, photoIndex) {
+  // Get the image element inside the photo container
+  var image = photoContainer.querySelector("img");
+
+  // Add an event listener to the image
+  image.addEventListener("click", function () {
+    openModal(pageIndex, photoIndex);
+    updateViewCount(pageIndex, photoIndex);
+    appendComments(pageIndex, photoIndex);
+  });
+    }
+    }//end of for loop
+
+    for (var i = 0; i < photoContainers.length; i++) {
+    var photoContainer = photoContainers[i];
+    var photoImage = photoContainer.querySelector("img");
+    photoContainer.removeEventListener("click", openModalForPhotoContainer);
+    photoContainer.addEventListener("click", openModalForPhotoContainer.bind(null, photoContainer, currentPageIndex, i));
+    }
+  photoContainers.forEach(function (container) {
+    horizon.appendChild(container);
+  });
+
+  // Attach event listener to the document for closing modals
+  document.addEventListener("click", function (event) {
+    if (event.target.classList.contains("close-button")) {
+      var modal = event.target.closest(".modal");
+      modal.style.display = "none";
+      // Remove the modal content to prevent duplication
+      modal.querySelector(".chat-wall").innerHTML = "";
+    }
+  });
+
+  // Attach event listener to the modal's content to prevent closing when clicking inside
+  var modalContents = document.getElementsByClassName("modal-content");
+  for (var m = 0; m < modalContents.length; m++) {
+    modalContents[m].addEventListener("click", function (event) {
+      event.stopPropagation();
+    });
+  }
+}
+
+
+  function openModal(pageIndex, photoIndex) {
+    var modalId = `myModal${pageIndex}-${photoIndex}`;
+    var modal = document.getElementById(modalId);
+
+    // Adding a close button functionality
+    var closeButton = modal.querySelector(".close-button");
+    closeButton.addEventListener("click", function () {
+      modal.style.display = "none";
+    });
+
+    // Update the modal height based on the screen height
+    var screenHeight = window.innerHeight;
+    var modalContent = modal.querySelector(".modal-content");
+    var modalHeight = screenHeight - 50; // Adjust the value to leave space at the bottom
+    modalContent.style.maxHeight = modalHeight + "px";
+    modalContent.style.overflowY = "auto"; // Add vertical scroll if needed
+
+    // Display the modal
+    modal.style.display = "block";
+  }
+
+  // Function to append comments to the modal's chat wall
+  function appendComments(pageIndex, photoIndex) {
+    var chatWall = document.querySelector(`#myModal${pageIndex}-${photoIndex} .chat-wall`);
+    chatWall.innerHTML = ''; // Clear existing comments
+
+    var comments = [
+      { username: "User1", text: "Hello, this is the first comment." },
+      { username: "User2", text: "Hi, User1! This is the second comment." },
+      { username: "User1", text: "Nice! This is the third comment." },
+    ];
+
+    for (var i = 0; i < comments.length; i++) {
+      var comment = comments[i];
+      var commentDiv = document.createElement("div");
+      commentDiv.className = "border p-2 mb-2 rounded";
+      commentDiv.innerHTML = `<i class="fas fa-user-circle" style="font-size: 20px; margin-right: 10px;"></i>
+        <strong>${comment.username}</strong>: ${comment.text}
+        <button class="btn btn-link btn-sm" onclick="replyTo('${comment.username}')">Reply</button>
+        <button class="btn btn-link btn-sm" onclick="editComment('${comment.username}')">Edit</button>
+        <button class="btn btn-link btn-sm" onclick="deleteComment('${comment.username}')">Delete</button>`;
+
+      chatWall.appendChild(commentDiv);
+    }
+  }
+
+  // Function to toggle heart icon and update heart count
+  function toggleHeart(heartIcon, pageIndex, photoIndex) {
+    // Ensure that the heartIcon is an element with the class "heart-icon"
+    if (!heartIcon || !heartIcon.classList.contains("heart-icon")) {
+      console.error("Invalid heart icon element");
+      return;
+    }
+
+    // Get the heart count element associated with this heart icon
+    var heartCountElement = heartIcon.nextElementSibling;
+    if (!heartCountElement || heartCountElement.id !== "heartCount") {
+      console.error("Invalid heart count element");
+      return;
+    }
+
+    // Get the current heart count value for the photo box
+    var currentHeartCount = heartCounts[pageIndex][photoIndex];
+
+    // Check if the heart icon is filled or empty
+    var isFilledHeart = heartIcon.classList.contains("far");
+
+    // Toggle the heart icon's class to switch between filled and empty heart
+    heartIcon.classList.toggle("fas"); // Font Awesome solid heart icon
+    heartIcon.classList.toggle("far"); // Font Awesome regular heart icon
+
+    // Update the heart count based on the toggle action
+    if (isFilledHeart) {
+      // Heart was filled, decrement the count
+      heartCountElement.textContent = currentHeartCount + 1;
+      heartCounts[pageIndex][photoIndex] = currentHeartCount + 1;
+      
+    } else {
+      // Heart was empty, increment the count
+      heartCountElement.textContent = currentHeartCount - 1;
+      heartCounts[pageIndex][photoIndex] = currentHeartCount - 1;
+    }
+  }
+
+  // Function to get the current page index
+  function getCurrentPageIndex() {
+    var currentPage = document.querySelector(".page:not([style='display: none;'])");
+    return Array.from(currentPage.parentNode.children).indexOf(currentPage);
+  }
+
+  
+  // Attach event listener to the photo containers to open the modal
+  var photoContainers = document.getElementsByClassName("photo-container");
+  for (var i = 0; i < photoContainers.length; i++) {
+    var photoContainer = photoContainers[i];
+    photoContainer.addEventListener("click", function () {
+      var photoIndex = Array.from(this.parentNode.children).indexOf(this);
+      openModal(getCurrentPageIndex(), photoIndex);
+      updateViewCount(getCurrentPageIndex(), photoIndex);
+      appendComments(getCurrentPageIndex(), photoIndex);
+    });
+  }
+
+  renderPhotoBoxes();
+  updatePhotoBoxes();
+  window.addEventListener("resize", updatePhotoBoxes);
+
+</script>  
+</body>
+
+</html>

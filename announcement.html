@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Announcement</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+    
+      .announcement-box {
+              max-width: 80%;
+              margin: 0 auto;
+              padding: 20px;
+              box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+              border-radius: 8px;
+              border: 1px solid #ccc;
+              background-color: #fff;
+          }
+  
+          .post-author {
+              font-size: 16px;
+              color: #365899;
+              font-weight: bold;
+              margin-bottom: 5px;
+          }
+  
+          .post-time {
+              font-size: 14px;
+              color: #888;
+              margin-bottom: 15px;
+          }
+  
+          .post-content {
+              font-size: 18px;
+              line-height: 1.6;
+              color: #333;
+              margin-bottom: 20px;
+          }
+  
+          .post-actions {
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              border-top: 1px solid #ccc;
+              padding-top: 10px;
+          }
+          .custom-width {
+          width: 100%; /* Adjust the width as needed */
+          /* Add any other styling you want for the announcement boxes */
+      }
+      
+    * {box-sizing: border-box}
+    body {font-family: Verdana, sans-serif; margin:0}
+    .mySlides {
+      display: none;
+    }
+    .mySlides img {
+          width: 70%;
+          border: 1px solid #ccc; /* Add a border around the thumbnails */
+          border-radius: 10px; /* Apply rounded corners to the thumbnails */
+      height: 250px; /* Set the desired height for the images */
+      object-position: center;
+      object-fit: cover; /* Maintain aspect ratio and cover the entire cell */
+      }
+    
+    /* Slideshow container */
+    .slideshow-container {
+      height: auto;
+      position: relative;
+      margin: auto;
+    }
+    
+    /* Next & previous buttons */
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 16px;
+      margin-top: -22px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.6s ease;
+      border-radius: 0 3px 3px 0;
+      user-select: none;
+    }
+    
+    /* Position the "next button" to the right */
+    .next {
+      right: 0;
+      border-radius: 3px 0 0 3px;
+    }
+    
+    /* On hover, add a black background color with a little bit see-through */
+    .prev:hover, .next:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+    
+  
+   
+    
+    /* The dots/bullets/indicators */
+    .dot {
+      cursor: pointer;
+      height: 15px;
+      width: 15px;
+      margin: 0 2px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.6s ease;
+    }
+    
+    .active, .dot:hover {
+      background-color: #717171;
+    }
+    
+    /* Fading animation */
+    .fade {
+      animation-name: fade;
+      animation-duration:6s;
+    }
+    
+    @keyframes fade {
+      from {opacity: .4} 
+      to {opacity: 1}
+    }
+    
+    /* On smaller screens, decrease text size */
+    @media only screen and (max-width: 300px) {
+      .prev, .next,.text {font-size: 11px}
+    }
+    .carousel-caption{
+      color:#333;
+      margin-bottom: 0%;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+        <!-- Sidebar Start -->
+        <div class="sidebar pe-4 pb-3">
+          <nav class="navbar bg-white navbar-dark">
+            <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+            <nav class="navbar navbar">
+              <div class="d-flex align-items-center ms-4 mb-2">
+                  <div class="position-relative">
+                      <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                      <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                  </div>
+                  <div class="ms-3">
+                      <h6 class="text-secondary mb-0">Sai Sai</h6>
+                      <span>Admin</span>
+                  </div>
+              </div>
+          </nav>
+              <div class="navbar-nav w-100">
+                <a href="dashboard.html" class="nav-item nav-link"><i class="fa fa-tachometer-alt me-2"></i>Dashboard</a> 
+                <a href="announcement.html" class="nav-item nav-link active" style="font-size:15px;"><i class="fas fa-bullhorn me-2" style="background-color: #0dcaf0;"></i>Announcement</a>
+                <a href="user_list.html" class="nav-link "><i class="fa fa-laptop me-2"></i>Users List</a>
+                 <a href="post_list.html" class="nav-item nav-link"><i class="fa fa-upload me-2"></i>Post Lists</a>
+                 <a href="club_dashboard.html" class="nav-item nav-link"><i class="fa fa-users me-2"></i>Clubs List</a>
+                <a href="scholarship_dashboard.html" class="nav-item nav-link " style="font-size:15px;"><i class="fa fa-graduation-cap me-2"  ></i>Scholarship List</a>
+               <a href="library_dashboard.html" class="nav-item nav-link"><i class="fa fa-book me-2"></i>Library List</a>
+                <a href="template_dashboard.html" class="nav-item nav-link "><i class="fa fa-file-alt me-2"></i>Template List</a>                    
+                <a href="admin_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>Logout</a>
+            </div>
+          </nav>
+      </div>
+        <!-- Sidebar End -->
+        <!-- Content Start -->
+<div class="content" style=" background-color: #e8f2f7;">
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-2 py-0">
+              
+  <a href="#" class="sidebar-toggler text-white bg-info flex-shrink-0">
+      <i class="fa fa-bars"></i>
+  </a>
+  <form class="d-none d-md-flex ms-4">
+      <input class="form-control bg-white btn-outline-info border-0" type="search" placeholder="Search">
+  </form>
+  <div class="navbar-nav align-items-center ms-auto">
+    <div class="nav-item">
+      <a href="admin_post.html" class="nav-link">
+          <i class="fa fa-upload "></i>
+          <span class="d-none d-lg-inline-flex text-white">Post</span>
+      </a>
+  </div>
+    
+      <div class="nav-item dropdown">
+          <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+              <i class=" nav-link fa fa-bell "></i>
+              <span class="d-none d-lg-inline-flex text-white">Notification</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+              <a href="#" class="dropdown-item">
+                  <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                  <small>1 minutes ago</small>
+              </a>
+              <hr class="dropdown-divider">
+              <a href="#" class="dropdown-item">
+                  <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                  <small>10 minutes ago</small>
+              </a>
+              <hr class="dropdown-divider">
+              <a href="#" class="dropdown-item">
+                  <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                  <small>15 minutes ago</small>
+              </a>
+              <hr class="dropdown-divider">
+              <a href="#" class="dropdown-item text-center">See all notifications</a>
+          </div>
+      </div>
+  </div>
+</nav>
+<!-- Navbar End -->
+<!-- announce Start -->
+<div class="container mt-4 col-md-10 col-sm-10"  >
+    <!-- Carousel Section -->
+        <div class="slideshow-container"  style="border-radius: 2px;">
+           <div class="mySlides fade">
+               <img class="d-block w-100" src="video/1.png" alt="Announcement 1 Image">
+                
+                <div class="carousel-caption">
+                  <h3 style="color: #333;">Exam Notice</h3>
+                    <p>Examination will be begin starting from 25.9.2023</p>
+                    <p>Released Date: 2023-07-30</p>
+                </div>
+            </div>
+
+            <div class="mySlides fade">
+                <img class="d-block w-100" src="video/2.png" alt="Announcement 2 Image">
+                <div class="carousel-caption">
+                  <h3 style="color: #333;">Project Presentation are going to start !</h3>
+                    <p>Everyone project Presentation are coming soon br sure to complete your projects</p>
+                    <p>Released Date: 2023-08-08</p>
+                </div>
+            </div>
+
+            <div class="mySlides fade">
+              <img class="d-block w-100" src="white.jpg" alt="Announcement 3 Image">
+              <div class="carousel-caption">
+                  <h3 style="color: #333;">School activity-Football match !</h3>
+                  <p>It's coming Friday (3pm-5pm) </p>
+                  <p>1st round_ 1st year : 2nd year(senior)</p>
+                  
+                  <p>Released Date: 2023-08-06</p>
+              </div>
+          </div>
+
+            <div class="mySlides fade">
+                <img class="d-block w-100" src="video/rule.png" alt="Announcement 4 Image">
+                            </div>
+            <!-- Add more carousel items for additional announcement posts -->
+            <a class="prev" onclick="plusSlides(-1)">❮</a>
+            <a class="next" onclick="plusSlides(1)">❯</a>
+        </div>
+        <br>
+        <div style="text-align:center">
+          <span class="dot" onclick="currentSlide(1)"></span> 
+          <span class="dot" onclick="currentSlide(2)"></span> 
+          <span class="dot" onclick="currentSlide(3)"></span>
+          <span class="dot" onclick="currentSlide(4)"></span>  
+        </div>
+        
+    <!-- carousal end-->
+</div>
+
+<br>
+    <!--post start-->
+  <div class="announcement-box custom-width" >
+        <div class="post-author">Admin</div>
+        <div class="post-time">2 hours ago</div>
+        <div class="post-content">
+            Dear users, we have exciting news to share! Our platform will be launching new features next week. Stay tuned for more updates!
+        </div>
+        <div class="post-actions">
+           
+            <div class="viewer-count">54 views</div>
+        </div>
+    </div>
+    <br>
+  <div class="announcement-box custom-width">
+        <div class="post-author">Admin</div>
+        <div class="post-time">12 hours ago</div>
+        <div class="post-content">
+            <b>University of Sidney International Scholarship</b><br>
+            MASTER/PhD degree <br>Dead Line:15 September 2023<br>Study in:Australia<br>Course start:2024
+
+        </div>
+        <div class="post-actions">
+           
+            <div class="viewer-count">26 views</div>
+        </div>
+  </div>
+
+<!--post end-->
+<!-- announce End -->
+
+        </div>
+        <!-- Content End -->
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+      
+        function plusSlides(n) {
+          showSlides((slideIndex += n));
+        }
+      
+        function currentSlide(n) {
+          showSlides((slideIndex = n));
+        }
+      
+        function showSlides(n) {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          if (n > slides.length) {
+            slideIndex = 1;
+          }
+          if (n < 1) {
+            slideIndex = slides.length;
+          }
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+        }
+      
+        let slideInterval;
+      
+        function startSlideshow() {
+          showSlides(slideIndex);
+          slideInterval = setInterval(() => {
+            plusSlides(1);
+          }, 6000); // Change this value to adjust the delay (in milliseconds)
+        }
+      
+        function pauseSlideshow() {
+          clearInterval(slideInterval);
+        }
+      
+        document.querySelector(".prev").addEventListener("click", () => {
+          pauseSlideshow();
+          plusSlides(-1);
+          startSlideshow();
+        });
+      
+        document.querySelector(".next").addEventListener("click", () => {
+          pauseSlideshow();
+          plusSlides(1);
+          startSlideshow();
+        });
+      
+        startSlideshow();
+      </script>
+</body>
+
+</html>

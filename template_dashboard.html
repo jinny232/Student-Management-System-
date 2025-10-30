@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <!-- Add CSS and library links for Bootstrap 5.0 -->
+
+    <style>
+   table img {
+        width:80px;
+        border: 1px solid #ccc; /* Add a border around the thumbnails */
+        border-radius: 10px; /* Apply rounded corners to the thumbnails */
+    height: 80px; /* Set the desired height for the images */
+    object-position: center;
+    object-fit: cover; /* Maintain aspect ratio and cover the entire cell */
+    }
+    .page-link{color:black;}
+    .pimg {
+        width: 60px;
+        border: 1px solid #ccc; /* Add a border around the thumbnails */
+        border-radius:100%; /* Apply rounded corners to the thumbnails */
+    height: 60px; /* Set the desired height for the images */
+    object-position: center;
+   }
+    
+  /* CSS to make the image inside the modal fit the modal size */
+  .modal-body img {
+    width: 100%;
+    height: 500px; 
+  }
+  /* Custom styles for the modal body text */
+.modal-body{
+  color: rgb(0, 0, 0);
+}
+.modal-header h5{color: rgb(0, 0, 0);}
+  .modal-content {
+    border-radius: 20px; /* Adjust the value to change the amount of rounding */
+    background-image: url('p.gif');/* Replace 'your-galaxy-image-url.jpg' with the actual URL of your galaxy image */
+  background-color: rgb(255, 255, 255);
+  background-size: cover;
+  background-repeat: no-repeat;
+  }
+
+
+/* Custom styles for the close button */
+.modal-header .btn-close {
+  color: rgb(0, 0, 0);
+  font-size: 1.5rem;
+  background-color: rgba(222, 216, 216, 0.3);
+  border: none;
+}
+
+/* Custom styles for the close button on hover */
+.modal-header .btn-close:hover {
+  background-color: rgba(96, 79, 79, 0.5);
+}
+      </style>
+</head>
+
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+      <!-- Sidebar Start -->
+      <div class="sidebar pe-4 pb-3">
+        <nav class="navbar bg-white navbar-dark">
+          <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+          <nav class="navbar navbar">
+            <div class="d-flex align-items-center ms-4 mb-2">
+                <div class="position-relative">
+                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                    <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                </div>
+                <div class="ms-3">
+                    <h6 class="text-secondary mb-0">Sai Sai</h6>
+                    <span>Admin</span>
+                </div>
+            </div>
+        </nav>
+            <div class="navbar-nav w-100">
+              <a href="dashboard.html" class="nav-item nav-link"><i class="fa fa-tachometer-alt me-2"></i>Dashboard</a> 
+              <a href="announcement.html" class="nav-item nav-link"><i class="fas fa-bullhorn me-2"></i>Announcement</a>
+              <a href="user_list.html" class="nav-link "><i class="fa fa-laptop me-2"></i>Users List</a>
+               <a href="post_list.html" class="nav-item nav-link"><i class="fa fa-upload me-2"></i>Post Lists</a>
+               <a href="club_dashboard.html" class="nav-item nav-link"><i class="fa fa-users me-2"></i>Clubs List</a>
+              <a href="scholarship_dashboard.html" class="nav-item nav-link"><i class="fa fa-graduation-cap me-2"></i>Scholarship List</a>
+             <a href="library_dashboard.html" class="nav-item nav-link"><i class="fa fa-book me-2"></i>Library List</a>
+              <a href="template_dashboard.html" class="nav-item nav-link active"><i class="fa fa-file-alt me-2" style="background-color: #0dcaf0;"></i>Template List</a>                    
+              <a href="admin_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>Logout</a>
+          </div>
+        </nav>
+    </div>
+    <!-- Sidebar End -->
+        <!-- Content Start -->
+        <div class="content"  style="background-color: #e8f2f7;">
+            <!-- Navbar Start -->
+            <nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-4 py-0">
+             
+              <a href="#" class="sidebar-toggler text-white flex-shrink-0" style="background-color: #0dcaf0;">
+                  <i class="fa fa-bars"></i>
+              </a>
+              <form class="d-none d-md-flex ms-4">
+                  <input class="form-control bg-white border-0" type="search" placeholder="Search">
+              </form>
+              <div class="navbar-nav align-items-center ms-auto">
+                  <div class="nav-item dropdown">
+                      <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+                          <i class=" nav-link fa fa-bell me-lg-2"></i>
+                          <span class="d-none d-lg-inline-flex text-white">Notification</span>
+                      </a>
+                      <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                              <small>1 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                              <small>10 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item">
+                              <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                              <small>15 minutes ago</small>
+                          </a>
+                          <hr class="dropdown-divider">
+                          <a href="#" class="dropdown-item text-center">See all notifications</a>
+                      </div>
+                  </div>
+                 
+                
+              </div>
+          </nav>
+            <!-- Navbar End -->
+
+          <!-- Template table Start -->
+  <div class="container-fluid pt-4 px-4" >
+    <div class="d-flex justify-content-between position-relative">
+      <h3 class="text-info mb-10">Template Lists</h3>
+      <div col="5">
+          <input type="date" class="form-control bg-white"  style="width:80%"> <i class="fa fa-filter " style="position:absolute;top:8px;font-size:20px;right:0;cursor:pointer"></i>
+      </div>
+     </div>
+
+    <div class="bg-white text-center rounded p-4">
+            <div class="table-responsive">
+        <table class="table  img-fluid text-start align-middle table-hover mb-0" id="postTable">
+          <thead>
+            <tr class="text-secondary">
+              <th scope="col">Uid</th>
+              <th scope="col">Profile</th>
+              <th scope="col">Name</th>
+              <th scope="col">Caption</th>
+               <th scope="col">Time</th>
+              <th scope="col">Cover Photo</th>
+              <th scope="col">Viewer</th>
+              <th scope="col">Like</th>
+              <th scope="col">Comments</th>
+               <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody  id="initialRows">
+            <!-- Table rows will be dynamically added here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+ 
+  <div class="container-fluid pt-4 px-0 d-none" id="additionalRowsContainer">
+    <div class="bg-white text-center rounded p-4">
+      <div class="table-responsive">
+        <table class="table img-fluid text-start align-middle table-hover mb-0" id="additionalRowsTable">
+          <tbody id="additionalRows">
+            <!-- Additional table rows will be dynamically added here -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+ 
+<div class="d-flex justify-content-center mt-3">
+  <nav aria-label="Page navigation example">
+    <ul class="pagination text-info">
+      <li class="page-item">
+        <a class="page-link" href="#" aria-label="Previous" id="previousPage">
+          <span aria-hidden="true">&laquo;</span>
+          <span class="sr-only">Previous</span>
+        </a>
+      </li>
+      <li class="page-item"><a class="page-link" href="#" id="pageLink1">1</a></li>
+      <li class="page-item"><a class="page-link" href="#" id="pageLink2">2</a></li>
+      <li class="page-item"><a class="page-link" href="#" id="pageLink3">3</a></li>
+      <li class="page-item">
+        <a class="page-link" href="#" aria-label="Next" id="nextPage">
+          <span aria-hidden="true">&raquo;</span>
+          <span class="sr-only">Next</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</div>
+  <!-- Template table End -->
+             <!-- Modal container -->
+  <div id="modalContainer"></div>
+        </div>
+        <!-- Content End -->
+    </div>
+
+    
+   
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.0/js/bootstrap.bundle.min.js"></script>
+   
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+      const data = [
+  {
+    uid:'001',
+    profile:'feed_image/p8.jpeg',
+    name:'John Doe',
+    time:'2.5.2023',
+    caption:'Amazing Template',
+    imgSrc: 'template_image/1.jpg',
+    viewer: '56',
+    ccount:'3',
+     like: '20',
+    comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'002',
+    profile:'feed_image/p9.jpeg',
+    name:'Thet Paing Phyo',
+    time:'6.6.2023',
+    caption:'First try',
+    imgSrc: 'template_image/2.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '21',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p10.jpeg',
+    name:'Ain Jinn Moe',
+    caption:'UI design',
+    time:'7.6.2023',
+    imgSrc: 'template_image/3.jpg',
+    viewer: '44',
+    ccount:'13',
+     like: '27',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    time:'22.7.2023',
+    caption:'Tech Online',
+    imgSrc: 'template_image/4.jpg',
+    viewer: '35',
+    ccount:'13',
+     like: '29',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'011',
+    profile:'feed_image/p2.png',
+    name:'Luke',
+    caption:'Festival',
+    time:'1.8.2023',
+    imgSrc: 'template_image/5.jpg',
+    viewer: '46',
+    ccount:'13',
+    like: '10',
+    comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'006',
+    profile:'feed_image/p10.jpeg',
+    name:'May Yadanar Bo',
+     time:'11.8.2023',
+    caption:'Show',
+    imgSrc: 'template_image/6.jpg',
+    viewer: '46',
+    ccount:'15',
+     like: '10',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'007',
+    profile:'feed_image/p1.jpeg',
+    name:'Yoon Thandar Zaw',
+    caption:'Gallery',
+     time:'14.8.2023',
+    imgSrc: 'template_image/7.jpg',
+    viewer: '46',
+    ccount:'22',
+     like: '30',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    caption:'Drink',
+     time:'11.6.2023',
+    imgSrc: 'template_image/8.png',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'009',
+    profile:'feed_image/p12.jpg',
+    name:'Sue',
+    caption:'Dashboard',
+     time:'9.7.2023',
+    imgSrc: 'template_image/9.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'010',
+    profile:'feed_image/p2.png',
+    name:'DK',
+    caption:'Online shop admin',
+     time:'1.7.2023',
+    imgSrc: 'template_image/10.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p2.png',
+    name:'Jinny',
+    caption:'Holiday',
+     time:'7.7.2023',
+    imgSrc: 'template_image/11.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+       uid:'004',
+    profile:'feed_image/p7.jpeg',
+    name:'Moe Satt Pwint',
+    caption:'Robot design',
+     time:'7.7.2023',
+    imgSrc: 'template_image/12.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'012',
+    profile:'feed_image/p2.png',
+    name:'Cake',
+    caption:'High Tech',
+     time:'1.8.2023',
+    imgSrc: 'template_image/13.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'001',
+    profile:'feed_image/p8.jpeg',
+    name:'John Doe',
+    caption:'Beauty',
+     time:'7.6.2023',
+    imgSrc: 'template_image/14.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p10.jpeg',
+    name:'Ain Jinn Moe',
+    caption:'Ice Cream',
+     time:'1.8.2023',
+    imgSrc: 'template_image/15.png',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {uid:'004',
+    profile:'feed_image/p7.jpeg',
+    name:'Moe Satt Pwint',
+    caption:'Fruit Shop',
+     time:'1.8.2023',
+    imgSrc: 'template_image/16.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'003',
+    profile:'feed_image/p11.jpeg',
+    name:'Thu Htoo San',
+    caption:'Hospital',
+     time:'1.8.2023',
+    imgSrc: 'template_image/17.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Responsive and functional. Perfect fit.","User-friendly and elegant. Bravo!"],
+  },
+  {
+    uid:'007',
+    profile:'feed_image/p1.jpeg',
+    name:'Yoon Thandar Zaw',
+    caption:'Health Care',
+     time:'1.8.2023',
+    imgSrc: 'template_image/18.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'006',
+    profile:'feed_image/p10.jpeg',
+    name:'May Yadanar Bo',
+    caption:'Login form',
+     time:'1.8.2023',
+    imgSrc: 'template_image/19.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    caption:'Template Store',
+     time:'1.8.2023',
+    imgSrc: 'template_image/20.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'001',
+    profile:'feed_image/p2.png',
+    name:'John Doe',
+    caption:'Amazing Template',
+     time:'1.8.2023',
+    imgSrc: 'template_image/1.jpg',
+    viewer: '56',
+    ccount:'3',
+     like: '20',
+    comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'002',
+    profile:'feed_image/p2.png',
+    name:'Thet Paing Phyo',
+    caption:'First try',
+     time:'1.8.2023',
+    imgSrc: 'template_image/2.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '21',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p2.png',
+    name:'Ain Jinn Moe',
+    caption:'UI design',
+     time:'1.8.2023',
+    imgSrc: 'template_image/3.jpg',
+    viewer: '44',
+    ccount:'13',
+     like: '27',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    caption:'Tech Online',
+     time:'1.8.2023',
+    imgSrc: 'template_image/4.jpg',
+    viewer: '35',
+    ccount:'13',
+     like: '29',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'011',
+    profile:'feed_image/p2.png',
+    name:'Luke',
+    caption:'Festival',
+     time:'1.8.2023',
+    imgSrc: 'template_image/5.jpg',
+    viewer: '46',
+    ccount:'13',
+    like: '10',
+    comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'006',
+    profile:'feed_image/p2.png',
+    name:'May Yadanar Bo',
+     time:'1.8.2023',
+    caption:'Show',
+    imgSrc: 'template_image/6.jpg',
+    viewer: '46',
+    ccount:'15',
+     like: '10',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'007',
+    profile:'feed_image/p2.png',
+    name:'Yoon Thandar Zaw',
+    caption:'Gallery',
+     time:'1.8.2023',
+    imgSrc: 'template_image/7.jpg',
+    viewer: '46',
+    ccount:'22',
+     like: '30',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    caption:'Drink',
+     time:'1.8.2023',
+    imgSrc: 'template_image/8.png',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'009',
+    profile:'feed_image/p2.png',
+    name:'Sue',
+    caption:'Dashboard',
+     time:'1.8.2023',
+    imgSrc: 'template_image/9.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'010',
+    profile:'feed_image/p2.png',
+    name:'DK',
+    caption:'Online shop admin',
+     time:'1.8.2023',
+    imgSrc: 'template_image/10.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p2.png',
+    name:'Jinny',
+     time:'1.8.2023',
+    caption:'Holiday',
+    imgSrc: 'template_image/11.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+       uid:'004',
+    profile:'feed_image/p2.png',
+    name:'Moe Satt Pwint',
+    caption:'Robot design',
+    time:'3.5.2023',
+    imgSrc: 'template_image/12.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'012',
+    profile:'feed_image/p2.png',
+    name:'Cake',
+    caption:'High Tech',
+    time:'3.5.2023',
+    imgSrc: 'template_image/13.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'001',
+    profile:'feed_image/p2.png',
+    name:'John Doe',
+    caption:'Beauty',
+    time:'3.5.2023',
+    imgSrc: 'template_image/14.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'005',
+    profile:'feed_image/p2.png',
+    name:'Ain Jinn Moe',
+    caption:'Ice Cream',
+    time:'3.5.2023',
+    imgSrc: 'template_image/15.png',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {uid:'004',
+    profile:'feed_image/p2.png',
+    name:'Moe Satt Pwint',
+    caption:'Fruit Shop',
+    time:'3.5.2023',
+    imgSrc: 'template_image/16.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'003',
+    profile:'feed_image/p2.png',
+    name:'thu Htoo San',
+    caption:'Hospital',
+    time:'3.5.2023',
+    imgSrc: 'template_image/17.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Responsive and functional. Perfect fit.","User-friendly and elegant. Bravo!"],
+  },
+  {
+    uid:'007',
+    profile:'feed_image/p2.png',
+    name:'Yoon Thandar Zaw',
+    caption:'Health Care',
+    time:'3.5.2023',
+    imgSrc: 'template_image/18.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'006',
+    profile:'feed_image/p2.png',
+    name:'May Yadanar Bo',
+    caption:'Login form',
+    time:'3.5.2023',
+    imgSrc: 'template_image/19.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+  {
+    uid:'008',
+    profile:'feed_image/p2.png',
+    name:'Khin Myo Thiri',
+    time:'3.5.2023',
+    caption:'Template Store',
+    imgSrc: 'template_image/20.jpg',
+    viewer: '46',
+    ccount:'13',
+     like: '26',
+     comments:["Impressive design. You're incredibly talented!",
+"Flawless and elegant. I'm loving it!"],
+  },
+];
+const rowsPerPage = 10;
+    let currentPage = 1;
+
+    function createTableRows(page) {
+      const tableBody = document.querySelector('#postTable tbody');
+      tableBody.innerHTML = '';
+
+      const startIndex = (page - 1) * rowsPerPage;
+      const endIndex = Math.min(startIndex + rowsPerPage, data.length);
+
+      for (let i = startIndex; i < endIndex; i++) {
+        const post = data[i];
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${post.uid}</td>
+          <td ><img src="${post.profile}" class="pimg" alt="Photo Thumbnail"></td>
+          <td>${post.name}</td>
+          <td>${post.caption}</td>
+          <td>${post.time}</td>
+          <td><img src="${post.imgSrc}" alt="Photo Thumbnail"></td>
+          <td >${post.viewer}</td>
+          <td>${post.like}</td>
+          <td>${post.ccount}</td>
+          <td>
+            <i class="fa fa-info-circle text-dark post-info-icon" data-bs-toggle="modal" data-bs-target="#exampleModal${i}"></i>
+            &nbsp;
+            <i class="fa fa-trash post-delete-icon" data-row-index="${i}"></i>
+          </td>
+        `;
+
+        tableBody.appendChild(tr);
+      }
+    }
+
+    function createModals() {
+      const modalContainer = document.querySelector('#modalContainer');
+      modalContainer.innerHTML = '';
+
+      data.forEach((post, index) => {
+        const modal = document.createElement('div');
+        modal.className = 'modal fade';
+        modal.id = `exampleModal${index}`;
+        modal.setAttribute('tabindex', '-1');
+        modal.setAttribute('aria-labelledby', `exampleModalLabel${index}`);
+        modal.setAttribute('aria-hidden', 'true');
+        modal.innerHTML = `
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel${index}">${post.caption}</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p>Name: ${post.name}</p>
+                <img src="${post.imgSrc}" alt="Photo Thumbnail">
+                <p>Viewer: ${post.viewer}</p>
+                <p>Like: ${post.like}</p>
+                <p>Comments:</p>
+              <ul>
+                ${post.comments.map(comment => `<li>${comment}</li>`).join('')}
+              </ul>
+              </div>
+            </div>
+          </div>
+        `;
+
+        modalContainer.appendChild(modal);
+      });
+    }
+ 
+    function showPostModal(event) {
+      const modalIndex = event.target.dataset.modalIndex;
+      const modal = new bootstrap.Modal(document.getElementById(`exampleModal${modalIndex}`));
+      modal.show();
+    }
+
+  
+function deleteRow(rowIndex) {
+  const confirmationModal = new bootstrap.Modal(document.getElementById('confirmationModal'));
+  
+  // Add event listener to the "Delete" button in the confirmation modal
+  const confirmDeleteButton = document.getElementById('confirmDeleteButton');
+  confirmDeleteButton.addEventListener('click', () => {
+    data.splice(rowIndex, 1);
+    updatePagination();
+    showPage(currentPage);
+    confirmationModal.hide();
+  });
+
+  // Show the confirmation modal
+  confirmationModal.show();
+}
+    
+
+function updatePagination() {
+      const totalPages = Math.ceil(data.length / rowsPerPage);
+      const paginationContainer = document.querySelector('.pagination');
+      paginationContainer.innerHTML = '';
+
+      const previousButton = document.createElement('li');
+      previousButton.className = 'page-item';
+      previousButton.innerHTML = `
+        <a class="page-link" href="#" aria-label="Previous">
+          <span aria-hidden="true">&laquo;</span>
+          <span class="sr-only">Previous</span>
+        </a>
+      `;
+      previousButton.addEventListener('click', () => {
+        if (currentPage > 1) {
+          currentPage--;
+          showPage(currentPage);
+        }
+      });
+
+      paginationContainer.appendChild(previousButton);
+
+      for (let i = 1; i <= totalPages; i++) {
+        const pageButton = document.createElement('li');
+        pageButton.className = 'page-item';
+        pageButton.innerHTML = `
+          <a class="page-link" href="#">${i}</a>
+        `;
+        pageButton.addEventListener('click', () => {
+          currentPage = i;
+          showPage(currentPage);
+        });
+
+        paginationContainer.appendChild(pageButton);
+      }
+
+      const nextButton = document.createElement('li');
+      nextButton.className = 'page-item';
+      nextButton.innerHTML = `
+        <a class="page-link" href="#" aria-label="Next">
+          <span aria-hidden="true">&raquo;</span>
+          <span class="sr-only">Next</span>
+        </a>
+      `;
+      nextButton.addEventListener('click', () => {
+        if (currentPage < totalPages) {
+          currentPage++;
+          showPage(currentPage);
+        }
+      });
+
+      paginationContainer.appendChild(nextButton);
+    }
+
+    
+  function showPostModal(rowIndex) {
+    const modal = new bootstrap.Modal(document.getElementById(`exampleModal${rowIndex}`));
+    modal.show();
+  }
+
+  function addIconActions(page) {
+    removeIconActions(); // Remove event listeners from previous page's info icons
+
+    const infoIcons = document.querySelectorAll('.post-info-icon');
+    const deleteIcons = document.querySelectorAll('.post-delete-icon');
+
+    infoIcons.forEach((icon, index) => {
+      const rowIndex = (page - 1) * rowsPerPage + index;
+      icon.addEventListener('click', () => showPostModal(rowIndex));
+    });
+
+    deleteIcons.forEach((icon, index) => {
+      const rowIndex = (page - 1) * rowsPerPage + index;
+      icon.addEventListener('click', () => deleteRow(rowIndex));
+    });
+  }
+
+  function showPage(page) {
+    createTableRows(page);
+    createModals();
+    addIconActions(page);
+    addCloseButtonActions();
+  }
+
+  function addIconActions() {
+    const infoIcons = document.querySelectorAll('.post-info-icon');
+    const deleteIcons = document.querySelectorAll('.post-delete-icon');
+
+    infoIcons.forEach((icon, index) => {
+      icon.addEventListener('click', showPostModal);
+      icon.dataset.modalIndex = index;
+    });
+
+    deleteIcons.forEach(icon => {
+      icon.addEventListener('click', deleteRow);
+    });
+  }
+
+  function closeModal(event) {
+    const modal = event.target.closest('.modal');
+    const bootstrapModal = new bootstrap.Modal(modal);
+    bootstrapModal.hide();
+  }
+
+  function addCloseButtonActions() {
+    const closeButtonList = document.querySelectorAll('.modal .btn-close');
+    closeButtonList.forEach(button => {
+      button.addEventListener('click', closeModal);
+    });
+  }
+
+  // Initialize the page with the initial data
+  updatePagination();
+  showPage(currentPage);
+</script>
+<!-- Confirmation Modal -->
+<div class="modal fade" id="confirmationModal" tabindex="-1" aria-labelledby="confirmationModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="confirmationModalLabel">Confirm Deletion</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Are you sure you want to delete this template post?
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmDeleteButton">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+
+</html>

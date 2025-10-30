@@ -1,0 +1,56 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Confirm OTP</title>
+
+   <link rel="stylesheet" href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+   <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+</head>
+<body>
+    <div class="h-screen  py-20 px-3" style=" background-color: e8f2f7;">
+        <div class="container mx-auto mt-20">
+            <div class="max-w-sm mx-auto md:max-w-lg">
+                <div class="w-full">
+                    <div class="bg-white h-100 py-3 rounded text-center">
+                          <h1 class="text-2xl font-bold">OTP Verification</h1>
+                          <div class="flex flex-col mt-4">
+                              <span>Enter the OTP you received at</span>
+                              <span class="font-bold">saisai********3@gmail.com</span>
+                          </div>
+                          
+                          <div id="otp" class="flex flex-row justify-center text-center px-2 mt-5">
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="first" maxlength="1" placeholder="2"/> 
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="second" maxlength="1" placeholder="8"/> 
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="third" maxlength="1" placeholder="8"/> 
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="fourth" maxlength="1" placeholder="4"/>
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="fifth" maxlength="1" placeholder="4"/> 
+                <input class="m-2 border h-10 w-10 text-center form-control rounded" type="text" id="sixth" maxlength="1" placeholder="2"/>
+                          </div>
+                          <div style="border: 1px solid gray; width: 150px; height: 35px; margin: 0 auto; background-color: 28a3d7; color: white; border-radius: 5px 5px 5px 5px;">
+                            <div class="p-1"><a href="admin_chage_password.html">Confirm</a></div>
+                          </div>
+                          <div class="flex justify-center text-center mt-5">
+                              <a class="flex items-center text-blue-700 hover:text-blue-900 cursor-pointer"><span class="font-bold">Resend OTP</span><i class='bx bx-caret-right ml-1'></i></a>
+                          </div>
+                          
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function(event) {
+
+function OTPInput() {
+const inputs = document.querySelectorAll('#otp > *[id]');
+for (let i = 0; i < inputs.length; i++) { inputs[i].addEventListener('keydown', function(event) { if (event.key==="Backspace" ) { inputs[i].value='' ; if (i !==0) inputs[i - 1].focus(); } else { if (i===inputs.length - 1 && inputs[i].value !=='' ) { return true; } else if (event.keyCode> 47 && event.keyCode < 58) { inputs[i].value=event.key; if (i !==inputs.length - 1) inputs[i + 1].focus(); event.preventDefault(); } else if (event.keyCode> 64 && event.keyCode < 91) { inputs[i].value=String.fromCharCode(event.keyCode); if (i !==inputs.length - 1) inputs[i + 1].focus(); event.preventDefault(); } } }); } } OTPInput(); });
+    </script>
+</body>
+</html>

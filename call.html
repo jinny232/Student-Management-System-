@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+    <title>Phone Call</title>
+    <style>
+        /* styles.css */
+        body {
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: #ffff;
+            background-color: #020202;
+        }
+
+        #calling-screen {
+            text-align: center;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        #controls {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        #controls button {
+            background: none;
+            border: none;
+            color: #ffff;
+            font-size: 24px;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+        b{ 
+            color: #fff;
+    font-size: 24px; 
+    font-family: 'Arial', sans-serif; 
+      position: absolute;
+            top: 47%;
+            left: 36%;
+        }
+        .loader {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            position: absolute;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            box-sizing: border-box;
+            animation: shadowRolling 2s linear infinite;
+        }
+        @keyframes shadowRolling {
+    0% {
+      box-shadow: 0px 0 rgba(240, 68, 68, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    12% {
+      box-shadow: 100px 0 white, 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    25% {
+      box-shadow: 110px 0 white, 100px 0 white, 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    36% {
+      box-shadow: 120px 0 white, 110px 0 white, 100px 0 white, 0px 0 rgba(255, 255, 255, 0);
+    }
+    50% {
+      box-shadow: 130px 0 white, 120px 0 white, 110px 0 white, 100px 0 white;
+    }
+    62% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 130px 0 white, 120px 0 white, 110px 0 white;
+    }
+    75% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 130px 0 white, 120px 0 white;
+    }
+    87% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 130px 0 white;
+    }
+    100% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0);
+    }
+  }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div id="calling-screen" class="hidden">
+        <b >Wait for a moment</b>
+    <span class="loader"></span>
+        <div id="controls">
+            <button id="speaker-button"><i class="fas fa-volume-up"></i></button>
+            <button id="mute-button"><i class="fas fa-microphone"></i></button>
+            <button id="share-screen-button"><i class="fas fa-desktop"></i></button>
+            <button id="end-call"><i class="fas fa-phone-slash"></i></button>
+        </div>
+    </div>
+    <audio id="calling-audio" loop autoplay >
+        <source src="video/ring.mp3" type="audio/mpeg">
+    </audio>
+    <script>
+        // app.js
+        const callingScreen = document.getElementById('calling-screen');
+        const endCallButton = document.getElementById('end-call');
+        const speakerButton = document.getElementById('speaker-button');
+        const muteButton = document.getElementById('mute-button');
+        const shareScreenButton = document.getElementById('share-screen-button');
+
+        // Simulate the call process
+        setTimeout(() => {
+            callingScreen.classList.remove('hidden');
+        }, 2000); // Simulating a 2-second delay before the calling screen appears
+
+        endCallButton.addEventListener('click', () => {
+            callingScreen.classList.add('hidden');
+            window.location.href = 'chatpage.html'; // Replace with your actual page path
+        
+        });
+
+        let isSpeakerOn = false;
+        speakerButton.addEventListener('click', () => {
+            isSpeakerOn = !isSpeakerOn;
+            speakerButton.innerHTML = isSpeakerOn ? '<i class="fas fa-volume-up"></i>' : '<i class="fas fa-volume-mute"></i>';
+            console.log('Speaker button clicked. Speaker is', isSpeakerOn ? 'on' : 'off');
+        });
+
+        let isMuted = false;
+        muteButton.addEventListener('click', () => {
+            isMuted = !isMuted;
+            muteButton.innerHTML = isMuted ? '<i class="fas fa-microphone-slash"></i>' : '<i class="fas fa-microphone"></i>';
+            console.log('Mute button clicked. Audio is', isMuted ? 'muted' : 'unmuted');
+        });
+
+        shareScreenButton.addEventListener('click', async () => {
+            try {
+                const stream = await navigator.mediaDevices.getDisplayMedia({ video: true });
+                const videoElement = document.createElement('video');
+                videoElement.srcObject = stream;
+                videoElement.autoplay = true;
+                document.body.appendChild(videoElement);
+            } catch (error) {
+                console.error('Error sharing screen:', error);
+            }
+        });
+        
+        const callingAudio = document.getElementById('calling-audio');
+    callingAudio.play();
+    </script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Video Call </title>
+    <style>
+      #video-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 75vh; /* Adjust the height as needed */
+        }
+        #local-video {
+            max-width: 100%;
+            max-height: 100%;
+        }
+        #controls {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+        }
+        #controls button {
+            margin: 0 10px;
+        }
+        .loader {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            position: absolute;
+            top: 85%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            box-sizing: border-box;
+            animation: shadowRolling 2s linear infinite;
+        }
+b{ color: #fff;
+    font-size: 24px; 
+    font-family: 'Arial', sans-serif; 
+           
+            position: absolute;
+            top: 83%;
+            left: 36%;
+        }
+  @keyframes shadowRolling {
+    0% {
+      box-shadow: 0px 0 rgba(240, 68, 68, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    12% {
+      box-shadow: 100px 0 white, 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    25% {
+      box-shadow: 110px 0 white, 100px 0 white, 0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0);
+    }
+    36% {
+      box-shadow: 120px 0 white, 110px 0 white, 100px 0 white, 0px 0 rgba(255, 255, 255, 0);
+    }
+    50% {
+      box-shadow: 130px 0 white, 120px 0 white, 110px 0 white, 100px 0 white;
+    }
+    62% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 130px 0 white, 120px 0 white, 110px 0 white;
+    }
+    75% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 130px 0 white, 120px 0 white;
+    }
+    87% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 130px 0 white;
+    }
+    100% {
+      box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, 255, 0);
+    }
+  }
+    </style>
+</head>
+<body style="background-color: black;">
+    <div id="video-container" >
+        <video id="local-video" autoplay playsinline style="border-radius: 10px;"></video>
+    </div>
+    <b style="color: #fff;">Wait for a moment</b>
+    <span class="loader"></span>
+    <div id="controls">
+        <button id="screenshot-button">
+            <i class="fas fa-camera"></i> 
+        </button>
+        <button id="mute-toggle">
+            <i class="fas fa-microphone"></i> Mute
+        </button>
+        <button id="share-screen-button"><i class="fas fa-desktop"></i></button>
+            
+        <button id="end-call" style="color: red;">
+            <i class="fas fa-phone-slash"></i> End Call
+        </button>
+        
+    </div>
+    <audio id="calling-audio" loop autoplay muted>
+        <source src="video/ring.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+          const shareScreenButton = document.getElementById('share-screen-button');
+
+        async function startVideo() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+                const localVideo = document.getElementById('local-video');
+                localVideo.srcObject = stream;
+            } catch (error) {
+                console.error('Error accessing webcam:', error);
+            }
+        }
+
+        function endCall() {
+            const localVideo = document.getElementById('local-video');
+            const stream = localVideo.srcObject;
+            const tracks = stream.getTracks();
+
+            tracks.forEach(track => track.stop());
+            localVideo.srcObject = null;
+            window.location.href = 'chatpage.html'; // Replace with your actual page path
+        
+        }
+
+        function takeScreenshot() {
+            const localVideo = document.getElementById('local-video');
+            const canvas = document.createElement('canvas');
+            canvas.width = localVideo.videoWidth;
+            canvas.height = localVideo.videoHeight;
+            canvas.getContext('2d').drawImage(localVideo, 0, 0, canvas.width, canvas.height);
+
+            const screenshotImage = document.createElement('a');
+            screenshotImage.href = canvas.toDataURL('image/png');
+            screenshotImage.download = 'screenshot.png';
+            screenshotImage.click();
+        }
+
+        function toggleMute() {
+            const localVideo = document.getElementById('local-video');
+            const stream = localVideo.srcObject;
+            
+            stream.getAudioTracks().forEach(track => {
+                track.enabled = !track.enabled;
+            });
+
+            const muteToggle = document.getElementById('mute-toggle');
+            if (stream.getAudioTracks()[0].enabled) {
+    muteToggle.innerHTML = '<i class="fas fa-microphone"></i> Mute';
+} else {
+    muteToggle.innerHTML = '<i class="fas fa-microphone-slash"></i> Unmute';
+}}
+
+shareScreenButton.addEventListener('click', async () => {
+            try {
+                const stream = await navigator.mediaDevices.getDisplayMedia({ video: true });
+                const videoElement = document.createElement('video');
+                videoElement.srcObject = stream;
+                videoElement.autoplay = true;
+                document.body.appendChild(videoElement);
+            } catch (error) {
+                console.error('Error sharing screen:', error);
+            }
+        });
+        
+        // Start video on page load
+        startVideo();
+
+        // Attach end call event
+        const endCallButton = document.getElementById('end-call');
+        endCallButton.addEventListener('click', endCall);
+
+        // Attach screenshot event
+        const screenshotButton = document.getElementById('screenshot-button');
+        screenshotButton.addEventListener('click', takeScreenshot);
+
+        // Attach mute/unmute event
+        const muteToggle = document.getElementById('mute-toggle');
+        muteToggle.addEventListener('click', toggleMute);
+        // Play the calling audio when the page loads
+        const callingAudio = document.getElementById('calling-audio');
+
+callingAudio.addEventListener('play', () => {
+    callingAudio.muted = false;
+});
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Club Profile</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/club.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid position-relative d-flex p-0">
+
+       <!-- Sidebar Start -->
+    <div class="sidebar pe-6 pb-3">
+        <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+    
+          <nav class="navbar navbar">
+              <div class="d-flex align-items-center ms-4 mb-4">
+                <div class="position-relative">
+                   <a href="profile.html"> <img class="rounded-circle" src="assets/images/gallery/shen.jpg" alt="" style="width: 40px; height: 40px;"></a>
+                    <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                </div>
+                <div class="ms-3">
+                    <h4 class="text-secondary fw-normal mb-0">April Moe</h4>
+                </div>
+            </div>
+              <div class="navbar-nav w-100">
+                <a href="info.html" class="nav-item nav-link"><i class="fa fa-user me-2"></i>Profile</a>
+                  <a href="announcement_user.html" class="nav-item nav-link"><i class="fas fa-bullhorn fa-lg me-2"></i>Announcement</a>
+                  <a href="newsfeed.html" class="nav-item nav-link"><i class="fas fa-newspaper me-2"></i>NewsFeed</a>
+                  <a href="Scholarship.html" class="nav-item nav-link"><i class="fas fa-graduation-cap me-2"></i>Scholarship</a>
+                  <a href="template.html" class="nav-item nav-link"><i class="fas fa-file-alt me-2"></i>Template</a>
+                  <a href="library-html.html" class="nav-item nav-link"><i class="fas fa-book me-2"></i>Library</a>
+                  <div class="nav-item dropdown">
+                    <a href="#" class="nav-item nav-link dropdown-toggle active" data-bs-toggle="dropdown"><i class="fas fa-users me-2"></i>Club</a>
+                    <div class="dropdown-menu bg-transparent border-0">
+                        <a href="club.html" class="dropdown-item"><i class="fas fa-user-friends me-2"></i>Club</a>
+                        <a href="joined.html" class="dropdown-item"><i class="fas fa-user-check me-2"></i>Joined Club</a>
+                        <a href="club-create.html" class="dropdown-item"><i class="fas fa-user-edit me-2"></i>Create Club</a>
+                    </div>
+                </div>   
+                  <a href="user_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>Logout</a>
+              </div>
+          </nav>
+      </div>
+      <!-- Sidebar End -->
+  
+  
+          <!-- Content Start -->
+          <div class="content" style="background-color: #e8f2f7;">
+              <!-- Navbar Start -->
+              <nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-4 py-0">
+                <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">
+                    <h2 class="text-secondary mb-0"><i class="fa fa-user"></i></h2>
+                </a>
+                <a href="#" class="sidebar-toggler text-light flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <form class="d-none d-md-flex ms-4">
+                    <input class="form-control bg-white btn-outline-info border-0" type="search" placeholder="Search">
+                </form>
+                <div class="navbar-nav align-items-center ms-auto">
+              
+                  <div class="nav-item">
+                    <a href="groupchat.html" class="nav-link">
+                        <i class="fa fa-envelope me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex text-white">Message</span>
+                    </a>
+                </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+                            <i class=" nav-link fa fa-bell me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex text-white">Notification</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                                <small>1 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                                <small>10 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                                <small>15 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">See all notifications</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+              <!-- Navbar End -->
+
+        <!--Club Profile Start-->
+        <div class="container-clubs">
+           
+            <div class="card-profile">
+                <div class="row">
+                <div class="col-9">
+                <div class="img">
+                <img src="img/js.png">
+                </div>
+                </div>
+             <div class="col-3">
+                <div class="icon-dropdown" style=" margin-top: 10px;">
+            <img src="img/logout.png" style="width: 20px; height: 20px; margin-top: 10px; margin-right: 5px;">
+            <div class="dropdown-content" style="right: 5px;">
+                <img src="img/logout.png" style="width: 20px; height: 20px;  margin-left: 10px;"><a style="color: black;">Leave</a>
+              </div>
+            </div>
+            </div>
+            </div>
+                <h1>JavaScript</h1>
+                <div class="profile-container">
+                 <i class="fas fa-users"></i>
+                <span>30 Members</span>
+                    <img src="img/user1.jpeg">
+                    <img src="img/user2.png">
+                    <img src="img/user3.jpeg">
+                    <img src="img/user4.jpeg">
+                    <button style="margin-left: 8px;"><a href="members.html" style="color: #3069c4; background-color: hsla(0, 0%,100%,.5); border-radius: 10px 10px;">See More</a></button>
+                </div>
+            </div>
+
+           
+        
+        
+
+
+
+        <!--Club Profile End-->
+
+
+
+     <!-- News Fedd Start -->
+            
+     <!--Post Box Start-->
+    
+    
+        <div class="container-post">
+      
+      
+      <div class="card-post1 bg-white">
+       
+          <div class="row">
+            <div class="col-1">
+        <div class="card-img">
+          <img src="img/user2.png" class="rounded-circle" style="width: 60px; height: 60px;">
+          </div>
+          </div>
+          <div class="col-10">
+          
+        <input type="text" class="form-control" id="search-bar" placeholder="Share or ask something!" >
+            
+        <div class="icons" style="margin-top: 15px; margin-bottom: 10px;" >
+        <i class="fa fa-camera"></i><span>Camera</span>
+        <i class="fa fa-play-circle"></i><span>Video</span>
+       <i class="fa fa-image"></i><span>Images</span>
+       <i class="fa fa-folder"></i><span>Files</span>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        
+    
+        
+
+        <!--Post Box End-->
+              
+        <!--Feed Start-->
+        
+         <div class="container-club">
+            
+            <div class="row g-0">
+                <div class="post-card1 mb-3 bg-white">
+                    <div class=" col-md-12 col-sm-12 col-xl-12">
+                        <div class="row">
+                            <div class="col-1">
+                                <img class="img1" src="img/js.png">
+                            </div>
+                            <div class="col-8">
+                                <div class="post-title">
+                                JavaScript
+                                </div>
+                            <div class="container-profile">
+                                <img class="img2" src="img/user4.jpeg">
+                                <span>Yoon<span class="just">| Just Now </span> </span>
+                                </div>
+                        </div>
+                       <div class="col-3">
+                        <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                            <i class="icon"><i class="fa fa-bars"></i></i>
+                            <div class="dropdown-content" style="right: 5px;">
+                              <i class="fa fa-trash">Delete</i>
+                              <i class="fa fa-info-circle">Report</i>
+                              <i class="fa fa-save"> Save</i>
+                            </div>
+                          </div>
+                    </div>
+                        </div >
+                        <div class="post-content1">
+                            <h6> JavaScript Project Ideas</h6>
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/js6.jpeg" style="height: 350px;"></a>
+
+                            <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                            <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>25</span> 
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                           
+                        </div>
+                        </div>
+                </div> 
+                </div>
+            </div>
+            <div class="row g-0">
+                <div class="post-card1 mb-3 bg-white">
+                    <div class=" col-md-12 col-sm-12 col-xl-12">
+                        <div class="row">
+                            <div class="col-1">
+                                <img class="img1" src="img/js.png">
+                            </div>
+                            <div class="col-8">
+                                <div class="post-title">
+                                JavaScript
+                                </div>
+                                <div class="container-profile">
+                                    <img class="img2" src="img/user3.jpeg">
+                                    <span>Rosy <span class="just">| 4 Hours </span> </span>
+                                    </div>
+                            </div>
+                                <div class="col-3">
+                                    <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                                        <i class="icon"><i class="fa fa-bars"></i></i>
+                                        <div class="dropdown-content" style="right: 5px;">
+                                          <i class="fa fa-trash">Delete</i>
+                                          <i class="fa fa-info-circle">Report</i>
+                                          <i class="fa fa-save"> Save</i>
+                                        </div>
+                                      </div>
+                            </div>
+                            </div>
+                            
+                        <div class="post-content1 bg-white">
+                            <h6>Full-Stack Developer</h6>
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal3" ><img src="img/bug.jpeg" style="height: 370px;"></a>
+
+                            <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                                <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>10</span> 
+                                <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal3" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                            </div>
+                        </div>
+                        </div>
+                </div>                   
+            </div>
+
+            <div class="row g-0">
+                <div class="post-card1 mb-3 bg-white">
+                    <div class=" col-md-12 col-sm-12 col-xl-12">
+                        <div class="row">
+                            <div class="col-1">
+                                <img class="img1" src="img/js.png">
+                            </div>
+                            <div class="col-8">
+                                <div class="post-title">
+                                JavaScript
+                                </div>
+                            <div class="container-profile">
+                                <img class="img2" src="img/user4.jpeg">
+                                <span>Yoon<span class="just">| Just Now </span> </span>
+                                </div>
+                        </div>
+                       <div class="col-3">
+                        <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                            <i class="icon"><i class="fa fa-bars"></i></i>
+                            <div class="dropdown-content" style="right: 5px;">
+                              <i class="fa fa-trash">Delete</i>
+                              <i class="fa fa-info-circle">Report</i>
+                              <i class="fa fa-save"> Save</i>
+                            </div>
+                          </div>
+                    </div>
+                        </div >
+                        <div class="post-content1">
+                            <h6> CSS Background</h6>
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/js2.png" style="height: 350px;"></a>
+
+                            <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                            <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>25</span> 
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                           
+                        </div>
+                        </div>
+                </div> 
+                </div>
+            </div>
+
+            <div class="row g-0">
+                <div class="post-card1 mb-3 bg-white">
+                    <div class=" col-md-12 col-sm-12 col-xl-12">
+                        <div class="row">
+                            <div class="col-1">
+                                <img class="img1" src="img/js.png">
+                            </div>
+                            <div class="col-8">
+                                <div class="post-title">
+                                JavaScript
+                                </div>
+                            <div class="container-profile">
+                                <img class="img2" src="img/user4.jpeg">
+                                <span>Yoon<span class="just">| Just Now </span> </span>
+                                </div>
+                        </div>
+                       <div class="col-3">
+                        <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                            <i class="icon"><i class="fa fa-bars"></i></i>
+                            <div class="dropdown-content" style="right: 5px;">
+                              <i class="fa fa-trash">Delete</i>
+                              <i class="fa fa-info-circle">Report</i>
+                              <i class="fa fa-save"> Save</i>
+                            </div>
+                          </div>
+                    </div>
+                        </div >
+                        <div class="post-content1">
+                            <h6> Array Method</h6>
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/js4.jpeg" style="height: 400px;"></a>
+
+                            <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                            <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>25</span> 
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                           
+                        </div>
+                        </div>
+                </div> 
+                </div>
+            </div>
+
+            <div class="row g-0">
+                <div class="post-card1 mb-3 bg-white">
+                    <div class=" col-md-12 col-sm-12 col-xl-12">
+                        <div class="row">
+                            <div class="col-1">
+                                <img class="img1" src="img/js.png">
+                            </div>
+                            <div class="col-8">
+                                <div class="post-title">
+                                JavaScript
+                                </div>
+                            <div class="container-profile">
+                                <img class="img2" src="img/user4.jpeg">
+                                <span>Yoon<span class="just">| Just Now </span> </span>
+                                </div>
+                        </div>
+                       <div class="col-3">
+                        <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                            <i class="icon"><i class="fa fa-bars"></i></i>
+                            <div class="dropdown-content" style="right: 5px;">
+                              <i class="fa fa-trash">Delete</i>
+                              <i class="fa fa-info-circle">Report</i>
+                              <i class="fa fa-save"> Save</i>
+                            </div>
+                          </div>
+                    </div>
+                        </div >
+                        <div class="post-content1">
+                            <h6> Programming Constructs</h6>
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/js7.jpeg" style="height: 400px;"></a>
+
+                            <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                            <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>25</span> 
+                            <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                           
+                        </div>
+                        </div>
+                </div> 
+                </div>
+            </div>
+            </div>
+        
+        <!--Feed End-->
+
+    <!--Community Start-->
+    
+    <div class="community-container">
+            
+               
+        <div id="community-card1">
+            
+            <div class="community-title">
+                <h2>Community</h2>
+            </div>
+            <div class="container-community1">
+                 <img src="img/js.png">
+                 <span><a href="javascript.html" style="color: #3069c4;">JavaScript</a></span>
+            </div>
+            <div class="members1">
+                 <i class="fas fa-users"></i>
+                 <span>45 Members</span>
+            </div>
+            <div class="container-community1">
+                <img src="img/java.png">
+                <span>Java Developers</span>
+           </div>
+           <div class="members1">
+                <i class="fas fa-users"></i>
+                <span>SQL</span>
+           </div>
+           <div class="container-community1">
+            <img src="img/c++.png">
+            <span>c++ Learners</span>
+            </div>
+            <div class="members1">
+            <i class="fas fa-users"></i>
+            <span>45 Members</span>
+            </div>
+            <div class="container-community1">
+            <img src="img/php.jpeg">
+            <span>PHP</span>
+            </div>
+            <div class="members1">
+            <i class="fas fa-users"></i>
+            <span>45 Members</span>
+            </div>
+            <div class="container-community1">
+            <img src="img/python.png">
+            <span>Python</span>
+            </div>
+           <div class="members1">
+           <i class="fas fa-users"></i>
+           <span>45 Members</span>
+           </div>
+
+          <div class="btn btn-outline-info" style="width: 80%; justify-content: center;background-color:rgb(70, 207, 244); color: #3069c4; margin-top: 20px;">
+            See More>>
+          </div>
+           </div>
+         </div>
+
+
+    <!--Community End-->
+
+        <!--Modal Start-->
+
+        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" >
+
+            <div class="modal-dialog modal-lg" style="background-color: white;">
+              <div class="modal-content p-3" style="background-color: white;">
+                <div class="modal-header" style="background-color: white; border: 0px;">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                  <div class="modal-body1 position-relative overflow-auto" style="margin-top: 0%;">
+                    <div class="container-club" style="width: 100%; margin-left: 0%; ">
+            
+                        <div class="row g-0">
+                            <div class="post-card1 mb-3 bg-white" style="width: 150%;">
+                                <div class=" col-md-12 col-sm-12 col-xl-12">
+                                    <div class="row">
+                                        <div class="col-1">
+                                            <img class="img1" src="img/js.png">
+                                        </div>
+                                        <div class="col-8">
+                                            <div class="post-title">
+                                            JavaScript
+                                            </div>
+                                        <div class="container-profile">
+                                            <img class="img2" src="img/user4.jpeg">
+                                            <span>Yoon<span class="just">| Just Now </span> </span>
+                                            </div>
+                                    </div>
+                                   <div class="col-3">
+                                    <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                                        <i class="icon"><i class="fa fa-bars"></i></i>
+                                        <div class="dropdown-content" style="right: 5px;">
+                                          <i class="fa fa-trash">Delete</i>
+                                          <i class="fa fa-info-circle">Report</i>
+                                          <i class="fa fa-save"> Save</i>
+                                        </div>
+                                      </div>
+                                </div>
+                                    </div >
+                                    <div class="post-content1">
+                                        <h6> JavaScript Project Ideas</h6>
+                                        <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/js6.jpeg" style="height: 400px;"></a>
+            
+                                        <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                                        <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>25</span> 
+                                        <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                                       
+                                    </div>
+                                    </div>
+                            </div> 
+                            </div>
+                        </div>
+                            </div>
+                            <div id="comment-people" style="margin-top: 20px;">
+                                
+                                
+                            <div class="row g-0 mb-3">
+                             <div class="col-1">
+                              
+                                <img src="img/user1.jpeg" alt="User Avatar" class="avatar" style="width: 30px; height: 30px; border-radius: 50%;">
+                                </div>
+                            
+                            <div class="col-10">
+                                
+                                <div class="card" style="width: 290px; height: 70px;margin-left: 10px;">
+                                    <h3 style="font-size: large; color: #3069c4; margin-top: 5px; margin-left: 5px;"> Rosy</h3>
+                                    <div class="com">
+                                    <span style="font-size: medium; margin-left: 5px; color: black; margin-bottom: 10px;">What are you asking?</span>
+                                    <span style="color: #3069c4; font-size: 14px; margin-left: 10px;">Reply</span>
+                                    <span style="color: #3069c4; font-size: 14px; margin-left: 15px;">Delete</span>
+                                     </div>
+                                </div>
+                            </div>
+                              </div>
+                             
+                              
+                              <div class="row g-0 mb-3">
+                                <div class="col-1">
+                                 
+                                   <img src="img/user2.png" alt="User Avatar" class="avatar" style="width: 30px; height: 30px; border-radius: 50%;">
+                                   </div>
+                               
+                               <div class="col-10">
+                                <div class="card" style="width: 250px; height: 70px; margin-left: 10px;">
+                                    <h3  style="font-size: large; color: #3069c4;  margin-top: 5px; margin-left: 5px;"> Thomas</h3>
+                                    <div class="com">
+                                    <span style="font-size: medium; margin-left: 5px; color: black; margin-bottom: 10px;">Ok</span>
+                                    <span style="color: #3069c4; font-size: 14px; margin-left: 100px;">Reply</span>
+                                    <span style="color: #3069c4; font-size: 14px; margin-left: 20px;">Delete</span>
+                                </div>
+                                </div>
+                               </div>
+                                 </div>
+                              </div>
+                              </div>
+                       
+                    
+
+                    <div class="modal-footer" style="margin-top: 2%;">
+                    
+                            <input type="text" placeholder=" Write a comment">
+                            <a class="post-comment text-secondary" id="comments-container"><i class="send-icon fas fa-paper-plane"></i></a>
+                        
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+                    
+                    
+                    <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-lg" style="background-color: white;">
+                          <div class="modal-content p-3" style="background-color: white;">
+                            <div class="modal-header" style="background-color: white; border: 0px;">
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                              <div class="modal-body1 position-relative overflow-auto" style="margin-top: 0%;">
+                                <div class="container-club" style="width: 100%; margin-left: 0%; ">
+                        
+                                    <div class="row g-0">
+                                        <div class="post-card1 bg-white" style="width: 150%;">
+                                            <div class=" col-md-12 col-sm-12 col-xl-12">
+                                                <div class="row">
+                                                    <div class="col-1">
+                                                        <img class="img1" src="img/js.png">
+                                                    </div>
+                                                    <div class="col-8">
+                                                        <div class="post-title">
+                                                        JavaScript
+                                                        </div>
+                                                        <div class="container-profile">
+                                                            <img class="img2" src="img/user3.jpeg">
+                                                            <span>Rosy <span class="just">| 4 Hours </span> </span>
+                                                            </div>
+                                                    </div>
+                                                        <div class="col-3">
+                                                            <div class="icon-dropdown" style="color: #3069c4; margin-top: 10px;">
+                                                                <i class="icon"><i class="fa fa-bars"></i></i>
+                                                                <div class="dropdown-content" style="right: 5px;">
+                                                                  <i class="fa fa-trash">Delete</i>
+                                                                  <i class="fa fa-info-circle">Report</i>
+                                                                  <i class="fa fa-save"> Save</i>
+                                                                </div>
+                                                              </div>
+                                                    </div>
+                                                    </div>
+                                                    
+                                                <div class="post-content1 bg-white">
+                                                    <h6>Full-Stack Developer</h6>
+                                                    <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal2" ><img src="img/bug.jpeg" style="height: 450px;"></a>
+                        
+                                                    <div class="icons1" style="margin-top: 10px; margin-bottom: 10px;">
+                                                        <i class="far fa-thumbs-up" style="margin-left: 25px;"></i><span>10</span> 
+                                                        <a href="" data-bs-toggle="modal" data-bs-target="#exampleModal3" > <i class="far fa-comment-alt" style="margin-left: 25px; color: #3069c4;"></i><span style="color: #3069c4;">2</span> </a>
+                                                    </div>
+                                                </div>
+                                                </div>
+                                        </div>                   
+                                    </div>
+                                        </div>
+                                        <div id="comment-people" style="margin-top: 20px;">
+                                            
+                                            
+                                        <div class="row g-0 mb-3">
+                                         <div class="col-1">
+                                          
+                                            <img src="img/user1.jpeg" alt="User Avatar" class="avatar" style="width: 30px; height: 30px; border-radius: 50%;">
+                                            </div>
+                                        
+                                            <div class="col-10">
+                                
+                                                <div class="card" style="width: 290px; height: 70px;  margin-left: 10px;">
+                                                    <h3 style="font-size: large; color: #3069c4; margin-top: 5px; margin-left: 5px;"> Rosy</h3>
+                                                    <div class="com">
+                                                    <span style="font-size: medium; margin-left: 5px; color: black; margin-bottom: 10px;">What are you asking?</span>
+                                                    <span style="color: #3069c4; font-size: 14px; margin-left: 10px;">Reply</span>
+                                                    <span style="color: #3069c4; font-size: 14px; margin-left: 15px;">Delete</span>
+                                                     </div>
+                                                </div>
+                                            </div>
+                                          </div>
+                                         
+                                          
+                                          <div class="row g-0 mb-3">
+                                            <div class="col-1">
+                                             
+                                               <img src="img/user2.png" alt="User Avatar" class="avatar" style="width: 30px; height: 30px; border-radius: 50%;">
+                                               </div>
+                                           
+                                           <div class="col-10">
+                                            <div class="card" style="width: 250px; height: 70px;  margin-left: 10px;">
+                                                <h3  style="font-size: large; color: #3069c4;  margin-top: 5px; margin-left: 5px;"> Thomas</h3>
+                                                <div class="com">
+                                                <span style="font-size: medium; margin-left: 5px; color: black; margin-bottom: 10px;">Ok</span>
+                                                <span style="color: #3069c4; font-size: 14px; margin-left: 100px;">Reply</span>
+                                                <span style="color: #3069c4; font-size: 14px; margin-left: 20px;">Delete</span>
+                                            </div>
+                                            </div>
+                                           </div>
+                                             </div>
+                                          </div>
+                                   </div>
+                                
+            
+                                <div class="modal-footer" style="margin-top: 2%;">
+                                
+                                        <input type="text" placeholder=" Write a comment">
+                                        <a class="post-comment text-secondary" id="comments-container"><i class="send-icon fas fa-paper-plane"></i></a>
+                                    
+                                </div>
+                                </div>
+                                </div>
+                                </div>
+                                </div>
+                                
+        <!--Modal End-->
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/club.js"></script>
+</body>
+
+</html>

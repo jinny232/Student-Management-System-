@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="colorlib-regform-7/images/icon.png" type="image/png">
+
+    <title>Profile Update</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet"> 
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/feed.css" rel="stylesheet">
+
+
+    <style>
+
+body{
+background-color:#e8f2f7;
+color:#69707a;
+}
+.img-account-profile {
+    height: 10rem;
+}
+.rounded-circle {
+    border-radius: 50% !important;
+}
+.card {
+    box-shadow: 0 0.15rem 1.75rem 0 rgb(33 40 50 / 15%);
+}
+.card .card-header {
+    font-weight: 500;
+}
+.card-header:first-child {
+    border-radius: 0.35rem 0.35rem 0 0;
+}
+.card-header {
+    padding: 1rem 1.35rem;
+    margin-bottom: 0;
+    background-color: rgba(33, 40, 50, 0.03);
+    border-bottom: 1px solid rgba(33, 40, 50, 0.125);
+}
+.form-control, .dataTable-input {
+    display: block;
+    width: 100%;
+    padding: 0.875rem 1.125rem;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1;
+    color: #69707a;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #c5ccd6;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: 0.35rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.row{
+    margin: 0 auto;
+}
+    </style>
+</head>
+
+<body>
+
+      <!-- Sidebar Start -->
+    <div class="sidebar pe-6 pb-3">
+        <div style="width:200px;height:55px;"><img src="./colorlib-regform-7/images/logo1.png" style="width:100%;height:100%;object-fit: contain;"alt=""></div>
+    <nav class="navbar navbar">
+              <div class="d-flex align-items-center ms-4 mb-4">
+                <div class="position-relative">
+                   <a href="profile.html"> <img class="rounded-circle" src="assets/images/gallery/shen.jpg" alt="" style="width: 40px; height: 40px;"></a>
+                    <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                </div>
+                <div class="ms-3">
+                    <h4 class="text-secondary fw-normal mb-0">April Moe</h4>
+                </div>
+            </div>
+              <div class="navbar-nav w-100">
+                <a href="info.html" class="nav-item nav-link"><i class="fa fa-user me-2"></i>Profile</a>
+                  <a href="announcement_user.html" class="nav-item nav-link"><i class="fas fa-bullhorn fa-lg me-2"></i>Announcement</a>
+                  <a href="newsfeed.html" class="nav-item nav-link"><i class="fas fa-newspaper me-2"></i>NewsFeed</a>
+                  <a href="Scholarship.html" class="nav-item nav-link"><i class="fas fa-graduation-cap me-2"></i>Scholarship</a>
+                  <a href="template.html" class="nav-item nav-link"><i class="fas fa-file-alt me-2"></i>Template</a>
+                  <a href="library-html.html" class="nav-item nav-link"><i class="fas fa-book me-2"></i>Library</a>
+                  <div class="nav-item dropdown">
+                    <a href="#" class="nav-item nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fas fa-users me-2"></i>Club</a>
+                    <div class="dropdown-menu bg-transparent border-0">
+                        <a href="club.html" class="dropdown-item"><i class="fas fa-user-friends me-2"></i>Club</a>
+                        <a href="club-posts.html" class="dropdown-item"><i class="fas fa-user-check me-2"></i>Joined Club</a>
+                        <a href="club-create.html" class="dropdown-item"><i class="fas fa-user-edit me-2"></i>Create Club</a>
+                    </div>
+                </div>   
+                  <a href="user_login.html" class="nav-item nav-link"><i class="fas fa-sign-in-alt me-2"></i>Logout</a>
+              </div>
+          </nav>
+      </div>
+      <!-- Sidebar End -->
+  
+  
+          <!-- Content Start -->
+          <div class="content">
+              <!-- Navbar Start -->
+              <nav class="navbar navbar-expand bg-info navbar-dark sticky-top px-4 py-0">
+                <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">
+                    <h2 class="text-secondary mb-0"><i class="fa fa-user"></i></h2>
+                </a>
+                <a href="#" class="sidebar-toggler text-light flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <form class="d-none d-md-flex ms-4">
+                    <input class="form-control bg-white btn-outline-info border-0" type="search" placeholder="Search">
+                </form>
+                <div class="navbar-nav align-items-center ms-auto">
+                  <div class="nav-item">
+                    <a href="post_form.html" class="nav-link">
+                        <i class="fa fa-upload me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex text-white">Post</span>
+                    </a>
+                </div>
+                  <div class="nav-item">
+                    <a href="chatpage.html" class="nav-link">
+                        <i class="fa fa-envelope me-lg-2"></i>
+                        <span class="d-none d-lg-inline-flex text-white">Message</span>
+                    </a>
+                </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown">
+                            <i class=" nav-link fa fa-bell me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex text-white">Notification</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-white border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Profile updated</h6>
+                                <small>1 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">New user added</h6>
+                                <small>10 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="text-secondary fw-normal mb-0">Password changed</h6>
+                                <small>15 minutes ago</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">See all notifications</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+              <!-- Navbar End -->
+    <div class="profile_content">
+     <div class="mt-2 ">
+        <div class="row justify-content-center" >
+            <div class="col">
+                <!-- Profile picture card-->
+                <div class="card  position-relative">
+                    <div class="card-header">Profile Picture</div>
+                    <div class="card-body text-center">
+                        <!-- Profile picture image-->
+                        <img class="img-account-profile rounded-circle mb-2" src="assets/images/gallery/shen.jpg" alt="">
+                        <a href=""><i class="fas fa-camera text-white bg-light rounded-circle p-2 position-absolute" style="margin-top: 128px; margin-left: -45px; font-size: large;"></i></a>
+                        <!-- Profile picture help block-->
+                        <div class="small font-italic text-muted mb-4">JPG or PNG no larger than 5 MB</div>
+                    </div>
+                </div>
+                <!-- Account details card-->
+                <div class="card mb-4">
+                    <div class="card-header">Account Details</div>
+                    <div class="card-body">
+                        <form>
+                            <!-- Form Group (username)-->
+                            <div class="mb-3">
+                                <label class="small mb-1 " for="inputUsername">Username</label>
+                                <input class="form-control bg-white" id="inputUsername" type="text" placeholder="Enter your username" value="April Moe">
+                            </div> 
+                            <!-- Form Group (email address)-->
+                            <div class="mb-3">
+                                <label class="small mb-1" for="inputEmailAddress">Email</label>
+                                <input class="form-control bg-white" id="inputEmailAddress" type="email" placeholder="Enter your email address" value="aprilmoe12@gmail.com">
+                            </div>
+                            <!-- Form Row-->
+                            <div class="mb-3">
+                                    <label class="small mb-1" for="inputPhone">Phone number</label>
+                                    <input class="form-control bg-white" id="inputPhone" type="tel" placeholder="Enter your phone number" value="09694327842">
+                            </div>
+                                <!-- Form Group (birthday)-->
+                            <div class="mb-3">
+                                    <label class="small mb-1" for="inputBirthday">Birthday</label>
+                                    <input class="form-control bg-white" id="inputBirthday" type="date" name="birthday" placeholder="Enter your birthday" value="6/8/2002">
+                            </div>                           
+                            <!-- Form Row-->
+                            <div class="mb-3">
+                                    <label class="small mb-1" for="inputOrgName">Year</label>
+                                    <select class="form-control bg-white" id="inputOrgName" placeholder="Enter your organization name" value="Second Year">
+                                        <option>First Year</option>
+                                        <option>Second Year</option>
+                                        <option>Third Year</option>
+                                        <option>Forth Year</option>
+                                        <option>Fifth Year</option>
+                                    </select>
+                            </div>
+                                <!-- Form Group (location)-->
+                                <div class="mb-3">
+                                    <label class="small mb-1" for="inputLocation">Address</label>
+                                    <textarea class="form-control bg-white" id="inputLocation" type="text" placeholder="Enter your location" value="Pyinmana, Nay Pyi Taw"></textarea>
+                                </div>
+                             <div class="mb-3">
+                                    <label class="small mb-1" for="inputBirthday">Current Password</label>
+                                    <input class="form-control bg-white" id="inputBirthday" type="password" name="birthday" placeholder="Enter your current birthday" value="">
+                            </div>
+                            <div class="mb-3">
+                                <label class="small mb-1" for="inputBirthday">New Password</label>
+                                <input class="form-control bg-white" id="inputBirthday" type="password" name="birthday" placeholder="Enter your new password">
+                        </div>    
+                            <!-- Save changes button-->
+                            <button class="btn btn-info" type="button">Save changes</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+          </div>
+         </div> 
+     </div>
+    </div>
+
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
